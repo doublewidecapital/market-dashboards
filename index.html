@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DoubleWide Capital — Market Dashboards</title>
+<style>
+  body { background:#0d1117; color:#c9d1d9; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; margin:0; padding:40px 20px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  h1 { color:#f0f6fc; font-size:24px; margin-bottom:6px; }
+  p { color:#8b949e; font-size:14px; margin-bottom:28px; }
+  .grid { display:grid; gap:16px; }
+  a.card { display:block; background:#161b22; border:1px solid #30363d; border-radius:8px; padding:20px 24px; text-decoration:none; transition:border-color .15s, background .15s; }
+  a.card:hover { border-color:#58a6ff; background:#1c2128; }
+  .title { color:#58a6ff; font-size:18px; font-weight:600; margin-bottom:6px; }
+  .meta { color:#8b949e; font-size:13px; }
+  .badge { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:12px; margin-left:8px; vertical-align:middle; }
+  .live { background:rgba(46,160,67,0.18); color:#3fb950; border:1px solid rgba(46,160,67,0.4); }
+  .eod { background:rgba(212,160,23,0.18); color:#d4a017; border:1px solid rgba(212,160,23,0.4); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Market Analytics &amp; Flow Dashboards</h1>
+  <p>Automated Intraday (5-Minute RTH) &amp; End-of-Day Quantitative Reports</p>
+  <div class="grid">
+    <a class="card" href="./gamma/">
+      <div class="title">SPX &amp; ES Gamma Reaction Framework <span class="badge live">INTRADAY 5M</span></div>
+      <div class="meta">Dealer GEX profile, 0–2 DTE directional flow, Vanna/Charm strikes, and ES levels.</div>
+    </a>
+    <a class="card" href="./mbad/">
+      <div class="title">S&amp;P 500 ETF-Weighted MBAD Breadth <span class="badge live">INTRADAY 5M</span></div>
+      <div class="meta">SPDR holdings-weighted return distribution curves across all 11 GICS sectors.</div>
+    </a>
+    <a class="card" href="./volregime/">
+      <div class="title">Volatility Regime Report <span class="badge eod">END OF DAY</span></div>
+      <div class="meta">Daily term structure, realized vs. implied volatility regime diagnostics.</div>
+    </a>
+  </div>
+</div>
+</body>
+</html>
