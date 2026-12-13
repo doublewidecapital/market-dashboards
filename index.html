@@ -1,48 +1,176 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DoubleWide Capital — Market Dashboards</title>
-<style>
-  body { background:#0d1117; color:#c9d1d9; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; margin:0; padding:40px 20px; }
-  .wrap { max-width:760px; margin:0 auto; }
-  h1 { color:#f0f6fc; font-size:24px; margin-bottom:6px; }
-  p { color:#8b949e; font-size:14px; margin-bottom:28px; }
-  .grid { display:grid; gap:16px; }
-  a.card { display:block; background:#161b22; border:1px solid #30363d; border-radius:8px; padding:20px 24px; text-decoration:none; transition:border-color .15s, background .15s; }
-  a.card:hover { border-color:#58a6ff; background:#1c2128; }
-  .title { color:#58a6ff; font-size:18px; font-weight:600; margin-bottom:6px; }
-  .meta { color:#8b949e; font-size:13px; }
-  .badge { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:12px; margin-left:8px; vertical-align:middle; }
-  .live { background:rgba(46,160,67,0.18); color:#3fb950; border:1px solid rgba(46,160,67,0.4); }
-  .eod { background:rgba(212,160,23,0.18); color:#d4a017; border:1px solid rgba(212,160,23,0.4); }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DoubleWide Capital — Market Dashboards</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #0b0f19;
+      color: #e2e8f0;
+      padding: 40px 24px;
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 36px;
+      border-bottom: 1px solid #1e293b;
+      padding-bottom: 20px;
+    }
+    .brand {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #38bdf8;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #f8fafc;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      font-size: 15px;
+      color: #94a3b8;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background-color: #111827;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      padding: 24px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.2s ease, transform 0.15s ease, background-color 0.2s ease;
+    }
+    .card:hover {
+      border-color: #38bdf8;
+      background-color: #151e32;
+      transform: translateY(-2px);
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .card-header h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #f8fafc;
+      line-height: 1.3;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .badge-intraday {
+      background-color: rgba(56, 189, 248, 0.15);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    .badge-eod {
+      background-color: rgba(167, 139, 250, 0.15);
+      color: #a78bfa;
+      border: 1px solid rgba(167, 139, 250, 0.3);
+    }
+    .card p {
+      font-size: 14px;
+      color: #94a3b8;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid #1e293b;
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.6;
+    }
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <h1>Market Analytics &amp; Flow Dashboards</h1>
-  <p>Automated Intraday (5-Minute RTH) &amp; End-of-Day Quantitative Reports</p>
-  <div class="grid">
-    <a class="card" href="./gamma/">
-      <div class="title">SPX &amp; ES Gamma Reaction Framework <span class="badge live">INTRADAY 5M</span></div>
-      <div class="meta">Dealer GEX profile, 0–2 DTE directional flow, Vanna/Charm strikes, and ES levels.</div>
-    </a>
-    <a class="card" href="./mbad/">
-      <div class="title">S&amp;P 500 ETF-Weighted MBAD Breadth <span class="badge live">INTRADAY 5M</span></div>
-      <div class="meta">SPDR holdings-weighted return distribution curves across all 11 GICS sectors.</div>
-    </a>
-    <a class="card" href="./volregime/">
-      <div class="title">Volatility Regime Report <span class="badge eod">END OF DAY</span></div>
-      <div class="meta">Daily term structure, realized vs. implied volatility regime diagnostics.</div>
-    </a>
-    <a class="card" href="sysflows/">
-      <div class="badge eod">END OF DAY</div>
-      <h2>Systematic Flows: CTA &amp; Vol-Control</h2>
-      <p>Exact CTA trend trigger levels, multi-day 50/200d crossover paths, next-day &amp; 1-week scenario flow matrices, and backtest curves.</p>
-    </a>
+  <div class="container">
+    <header>
+      <div class="brand">DoubleWide Capital — Market Dashboards</div>
+      <h1>Market Analytics &amp; Flow Dashboards</h1>
+      <div class="subtitle">Automated Intraday (5-Minute RTH) &amp; End-of-Day Quantitative Reports</div>
+    </header>
 
+    <div class="grid">
+      <a class="card" href="gamma/">
+        <div>
+          <div class="card-header">
+            <h2>SPX &amp; ES Gamma Reaction Framework</h2>
+            <span class="badge badge-intraday">Intraday 5M</span>
+          </div>
+          <p>Dealer GEX profile, 0–2 DTE directional flow, Vanna/Charm strikes, and ES levels.</p>
+        </div>
+      </a>
+
+      <a class="card" href="mbad/">
+        <div>
+          <div class="card-header">
+            <h2>S&amp;P 500 ETF-Weighted MBAD Breadth</h2>
+            <span class="badge badge-intraday">Intraday 5M</span>
+          </div>
+          <p>SPDR holdings-weighted return distribution curves across all 11 GICS sectors.</p>
+        </div>
+      </a>
+
+      <a class="card" href="volregime/">
+        <div>
+          <div class="card-header">
+            <h2>Volatility Regime Report</h2>
+            <span class="badge badge-eod">End of Day</span>
+          </div>
+          <p>Daily term structure, realized vs. implied volatility regime diagnostics.</p>
+        </div>
+      </a>
+
+      <a class="card" href="sysflows/">
+        <div>
+          <div class="card-header">
+            <h2>Systematic Flows: CTA &amp; Vol-Control</h2>
+            <span class="badge badge-eod">End of Day</span>
+          </div>
+          <p>Exact CTA trend triggers, multi-day 50/200d crossover paths, next-day &amp; 1-week scenario flow matrices, and backtests.</p>
+        </div>
+      </a>
+    </div>
+
+    <footer>
+      <strong>Disclaimer:</strong> The quantitative models, market data, and analytics presented on these dashboards are for informational and educational purposes only and do not constitute investment, financial, or trading advice. All figures—including dealer gamma exposure, breadth metrics, volatility regimes, and systematic CTA/Volatility Control flow projections—are model-based estimates subject to market conditions and data latency. Past performance is not indicative of future results. Trading futures, options, and equities involves substantial risk of loss.
+    </footer>
   </div>
-</div>
 </body>
 </html>
