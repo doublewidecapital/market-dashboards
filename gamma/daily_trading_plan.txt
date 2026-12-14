@@ -1,23 +1,23 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-14 08:35 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-14 08:40 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,066.17 | VIX 23.31 (+0.06, IV Pctl: 85th) | RV21: 27.1%
+- Spot / VIX / RV21: 7,066.17 | VIX 23.24 (-0.01, IV Pctl: 85th) | RV21: 27.1%
 - Base Case Regime: Negative Gamma + Crowded Hedging: Fragile, Put Walls Are Magnets
-- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-3.73B vs. Multi: $-93.69B)
+- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-3.75B vs. Multi: $-93.51B)
 - Vanna & Charm: BREACHED: Put Wall Vacuum Active | Charm: Balanced Pin (Mid-Range)
-- Net Dealer GEX: $-93.69B (76% Negative Gamma)
+- Net Dealer GEX: $-93.51B (77% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7050 (484.7M), 7075 (147.4M)
-- Gamma Flip Level: 7,425.05
-- Primary Support (Put Walls): 7075 (1195.0M), 7060 (1100.3M)
+- Primary Resistance (Call Walls): 7050 (472.6M), 7075 (144.4M)
+- Gamma Flip Level: 7,375.36
+- Primary Support (Put Walls): 7075 (1254.4M), 7060 (1130.0M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
 - Primary 0DTE Structure [2026-12-14 (0DTE)]: Bearish Put Debit Spread (15-pt Width) [PASS]
-  * Strikes: 7060/7075 | Mid Price: $5.20 Debit | Net Delta: -0.27Δ
-  * Max Profit: $980 | Max Risk: $520 | Breakeven: 7,069.80
+  * Strikes: 7060/7075 | Mid Price: $4.80 Debit | Net Delta: -0.28Δ
+  * Max Profit: $1,020 | Max Risk: $480 | Breakeven: 7,070.20
   * Rationale: Dealers sell futures below breached 7075 Put Wall. | Invalidation: Reclaim and 15m hold above 7075.
 - Base Case Invalidation: Reclaim and hold above the gamma flip (7,136.83).
 
