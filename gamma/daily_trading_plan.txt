@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-14 10:35 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-14 10:40 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,099.46 | VIX 22.02 (-1.23, IV Pctl: 83th) | RV21: 27.1%
+- Spot / VIX / RV21: 7,092.01 | VIX 22.2 (-1.05, IV Pctl: 83th) | RV21: 27.1%
 - Base Case Regime: Negative Gamma + Crowded Hedging: Fragile, Put Walls Are Magnets
-- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-2.44B vs. Multi: $-83.07B)
-- Vanna & Charm: BREACHED: Put Wall Vacuum Active | Charm: Put Buyback Bid (Near Put Wall)
-- Net Dealer GEX: $-83.07B (73% Negative Gamma)
+- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-2.81B vs. Multi: $-84.6B)
+- Vanna & Charm: INACTIVE: Normal Positioning | Charm: Balanced Pin (Mid-Range)
+- Net Dealer GEX: $-84.6B (74% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7115 (259.7M), 7110 (184.5M)
-- Gamma Flip Level: 7,399.77
-- Primary Support (Put Walls): 7100 (970.7M), 7075 (410.4M)
+- Primary Resistance (Call Walls): 7075 (227.6M), 7115 (103.6M)
+- Gamma Flip Level: 7,405.44
+- Primary Support (Put Walls): 7075 (893.4M), 7100 (793.6M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
-- Primary 0DTE Structure [2026-12-14 (0DTE)]: Bearish Put Debit Spread (15-pt Width) [PASS]
-  * Strikes: 7085/7100 | Mid Price: $5.55 Debit | Net Delta: -0.38Δ
-  * Max Profit: $945 | Max Risk: $555 | Breakeven: 7,094.45
-  * Rationale: Dealers sell futures below breached 7100 Put Wall. | Invalidation: Reclaim and 15m hold above 7100.
-- Base Case Invalidation: Reclaim and hold above the gamma flip (7,170.45).
+- Primary 0DTE Structure [2026-12-14 (0DTE)]: Bullish Put Credit Spread (15-pt Width) [PASS]
+  * Strikes: 7075/7060 | Mid Price: $2.80 Credit | Net Delta: +0.09Δ
+  * Max Profit: $280 | Max Risk: $1,220 | Breakeven: 7,072.20
+  * Rationale: Anchored at 7075 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 7075 Put Wall.
+- Base Case Invalidation: Reclaim and hold above the gamma flip (7,162.93).
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
