@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Live Volatility Regime Dashboard — 12/11/26</title>
+<title>Live Volatility Regime Dashboard — 12/14/26</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
 <style>
@@ -112,33 +112,33 @@
 
   <header class="report-header">
     <div class="badge-row">
-      <span class="regime-badge">Red Regime Confirmed &bull; Score 3.1 / 10</span>
-      <span class="date-tag">Session Close: 12/11/26 &bull; Auto-Fetched Live Market Data</span>
+      <span class="regime-badge">Red Regime Confirmed &bull; Score 2.5 / 10</span>
+      <span class="date-tag">Session Close: 12/14/26 &bull; Auto-Fetched Live Market Data</span>
     </div>
-    <h1>Red Regime Confirmed: SPX Settles at 7,066.17 (+19.60 pts / +0.28%) as VIXM/VIXY Holds 1.396 vs. 1.406</h1>
-    <p class="subtitle">Spot VIX moved -2.98 pts to 23.25, front-end skew (VIX9D/VIX) stands at 1.00, and VIX/VIX3 term structure closed at 0.96 against a 21-day realized volatility of 27.1.</p>
+    <h1>Red Regime Confirmed: SPX Settles at 6,984.58 (-81.59 pts / -1.15%) as VIXM/VIXY Holds 1.385 vs. 1.401</h1>
+    <p class="subtitle">Spot VIX moved +1.74 pts to 24.99, front-end skew (VIX9D/VIX) stands at 1.03, and VIX/VIX3 term structure closed at 0.99 against a 21-day realized volatility of 27.3.</p>
   </header>
 
   <section class="kpi-strip">
     <div class="kpi-card">
       <div class="kpi-label">Pillar 1 &bull; VIXM/VIXY Trend</div>
-      <div class="kpi-val c-red">1.357</div>
-      <div class="kpi-sub c-red">8d EMA (1.396) &lt; 21d EMA (1.406)</div>
+      <div class="kpi-val c-red">1.349</div>
+      <div class="kpi-sub c-red">8d EMA (1.385) &lt; 21d EMA (1.401)</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Pillar 2 &bull; SPX Spot vs EMAs</div>
-      <div class="kpi-val c-red">7,066.17</div>
-      <div class="kpi-sub">8d: 7,197.1 &bull; 21d: 7,295.5</div>
+      <div class="kpi-val c-red">6,984.58</div>
+      <div class="kpi-sub">8d: 7,149.8 &bull; 21d: 7,267.2</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Pillar 3 &bull; Front-End Skew</div>
-      <div class="kpi-val c-orange">1.00</div>
+      <div class="kpi-val c-orange">1.03</div>
       <div class="kpi-sub">VIX9D / VIX (Flat / Inverted Stress)</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Pillar 4 &bull; Spot VIX / Term</div>
-      <div class="kpi-val c-blue">23.25 (-2.98)</div>
-      <div class="kpi-sub">VIX/VIX3: 0.96 &bull; RV21: 27.1</div>
+      <div class="kpi-val c-blue">24.99 (+1.74)</div>
+      <div class="kpi-sub">VIX/VIX3: 0.99 &bull; RV21: 27.3</div>
     </div>
   </section>
 
@@ -150,7 +150,7 @@
     </div>
     <div class="chart-card">
       <div class="chart-title">Pillar 2: SPX Close vs. 8d/21d EMAs &amp; Window Range</div>
-      <div class="chart-desc">SPX daily closes with 15-session swing low (6,910.39) and swing high (7,405.98) markers.</div>
+      <div class="chart-desc">SPX daily closes with 15-session swing low (6,984.58) and swing high (7,405.98) markers.</div>
       <div class="canvas-wrap"><canvas id="pillar2Chart"></canvas></div>
     </div>
   </div>
@@ -170,19 +170,19 @@
 
   <div class="chart-card full">
     <div class="chart-title">Next-Cycle Expiration P/L Payoff Simulator (1-Lot SPX, Spot-Anchored)</div>
-    <div class="chart-desc">Expiration payoff profiles dynamically anchored to the latest SPX close (7,066.17).</div>
+    <div class="chart-desc">Expiration payoff profiles dynamically anchored to the latest SPX close (6,984.58).</div>
     <div class="canvas-wrap tall"><canvas id="optionsChart"></canvas></div>
   </div>
 
   <div class="bottom-line">
-    <strong>Bottom Line:</strong> As of the <strong>12/11/26</strong> close, the 4-pillar model reads <strong>Red Regime Confirmed (3.1 / 10)</strong> with SPX at <strong>7,066.17</strong>, VIXM/VIXY at <strong>1.357</strong> (8d EMA 1.396 vs. 21d EMA 1.406), and spot VIX at <strong>23.25</strong>.
+    <strong>Bottom Line:</strong> As of the <strong>12/14/26</strong> close, the 4-pillar model reads <strong>Red Regime Confirmed (2.5 / 10)</strong> with SPX at <strong>6,984.58</strong>, VIXM/VIXY at <strong>1.349</strong> (8d EMA 1.385 vs. 21d EMA 1.401), and spot VIX at <strong>24.99</strong>.
   </div>
 
 </div>
 
 <script>
-const rawData = [{"date": "11/20/26", "ratio": 1.186, "r_ema8": 1.353, "r_ema21": 1.422, "vix9d_vix": 1.13, "rv21": 25.9, "spx": 6910.39, "s_ema8": 7283.4, "s_ema21": 7454.8, "vix_vix3": 1.16, "vix": 35.89}, {"date": "11/23/26", "ratio": 1.317, "r_ema8": 1.345, "r_ema21": 1.413, "vix9d_vix": 1.04, "rv21": 31.3, "spx": 7237.17, "s_ema8": 7273.1, "s_ema21": 7435.0, "vix_vix3": 1.04, "vix": 26.62}, {"date": "11/24/26", "ratio": 1.328, "r_ema8": 1.342, "r_ema21": 1.405, "vix9d_vix": 1.01, "rv21": 31.2, "spx": 7201.09, "s_ema8": 7257.1, "s_ema21": 7413.7, "vix_vix3": 1.03, "vix": 26.36}, {"date": "11/25/26", "ratio": 1.279, "r_ema8": 1.328, "r_ema21": 1.394, "vix9d_vix": 1.05, "rv21": 31.0, "spx": 7182.78, "s_ema8": 7240.6, "s_ema21": 7392.7, "vix_vix3": 1.08, "vix": 28.29}, {"date": "11/27/26", "ratio": 1.345, "r_ema8": 1.331, "r_ema21": 1.389, "vix9d_vix": 1.01, "rv21": 31.6, "spx": 7297.49, "s_ema8": 7253.2, "s_ema21": 7384.1, "vix_vix3": 1.0, "vix": 23.81}, {"date": "11/30/26", "ratio": 1.409, "r_ema8": 1.349, "r_ema21": 1.391, "vix9d_vix": 1.04, "rv21": 31.8, "spx": 7344.73, "s_ema8": 7273.6, "s_ema21": 7380.5, "vix_vix3": 0.97, "vix": 21.96}, {"date": "12/01/26", "ratio": 1.462, "r_ema8": 1.374, "r_ema21": 1.397, "vix9d_vix": 1.01, "rv21": 31.5, "spx": 7404.2, "s_ema8": 7302.6, "s_ema21": 7382.7, "vix_vix3": 0.93, "vix": 19.26}, {"date": "12/02/26", "ratio": 1.502, "r_ema8": 1.402, "r_ema21": 1.407, "vix9d_vix": 0.97, "rv21": 31.4, "spx": 7401.26, "s_ema8": 7324.5, "s_ema21": 7384.3, "vix_vix3": 0.91, "vix": 18.38}, {"date": "12/03/26", "ratio": 1.492, "r_ema8": 1.422, "r_ema21": 1.415, "vix9d_vix": 0.97, "rv21": 31.4, "spx": 7405.98, "s_ema8": 7342.6, "s_ema21": 7386.3, "vix_vix3": 0.91, "vix": 18.46}, {"date": "12/04/26", "ratio": 1.43, "r_ema8": 1.424, "r_ema21": 1.416, "vix9d_vix": 1.04, "rv21": 31.1, "spx": 7297.07, "s_ema8": 7332.5, "s_ema21": 7378.2, "vix_vix3": 0.96, "vix": 21.67}, {"date": "12/07/26", "ratio": 1.392, "r_ema8": 1.417, "r_ema21": 1.414, "vix9d_vix": 1.09, "rv21": 27.3, "spx": 7222.54, "s_ema8": 7308.1, "s_ema21": 7364.1, "vix_vix3": 0.98, "vix": 23.26}, {"date": "12/08/26", "ratio": 1.424, "r_ema8": 1.418, "r_ema21": 1.415, "vix9d_vix": 1.07, "rv21": 27.3, "spx": 7257.08, "s_ema8": 7296.7, "s_ema21": 7354.3, "vix_vix3": 0.96, "vix": 21.83}, {"date": "12/09/26", "ratio": 1.452, "r_ema8": 1.426, "r_ema21": 1.418, "vix9d_vix": 1.05, "rv21": 25.9, "spx": 7258.07, "s_ema8": 7288.1, "s_ema21": 7345.6, "vix_vix3": 0.94, "vix": 20.73}, {"date": "12/10/26", "ratio": 1.34, "r_ema8": 1.407, "r_ema21": 1.411, "vix9d_vix": 1.08, "rv21": 27.6, "spx": 7046.57, "s_ema8": 7234.5, "s_ema21": 7318.4, "vix_vix3": 1.02, "vix": 26.23}, {"date": "12/11/26", "ratio": 1.357, "r_ema8": 1.396, "r_ema21": 1.406, "vix9d_vix": 1.0, "rv21": 27.1, "spx": 7066.17, "s_ema8": 7197.1, "s_ema21": 7295.5, "vix_vix3": 0.96, "vix": 23.25}];
-const payoffData = {"spots": [6800, 6805, 6810, 6815, 6820, 6825, 6830, 6835, 6840, 6845, 6850, 6855, 6860, 6865, 6870, 6875, 6880, 6885, 6890, 6895, 6900, 6905, 6910, 6915, 6920, 6925, 6930, 6935, 6940, 6945, 6950, 6955, 6960, 6965, 6970, 6975, 6980, 6985, 6990, 6995, 7000, 7005, 7010, 7015, 7020, 7025, 7030, 7035, 7040, 7045, 7050, 7055, 7060, 7065, 7070, 7075, 7080, 7085, 7090, 7095, 7100, 7105, 7110, 7115, 7120, 7125, 7130, 7135, 7140, 7145, 7150, 7155, 7160, 7165, 7170, 7175, 7180, 7185, 7190, 7195, 7200, 7205, 7210, 7215, 7220], "bear_call": [1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1350.0, 850.0, 350.0, -150.0, -650.0, -1150.0, -1650.0, -2150.0, -2650.0, -3150.0, -3150.0, -3150.0, -3150.0, -3150.0, -3150.0, -3150.0, -3150.0, -3150.0], "bear_put": [4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4135.0, 3635.0, 3135.0, 2635.0, 2135.0, 1635.0, 1135.0, 635.0, 135.0, -365.0, -865.0, -1365.0, -1865.0, -2365.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0], "put_bwb": [-3975.0, -3975.0, -3975.0, -3975.0, -3975.0, -3975.0, -3975.0, -3475.0, -2975.0, -2475.0, -1975.0, -1475.0, -975.0, -475.0, 25.0, 525.0, 1025.0, 1525.0, 2025.0, 2525.0, 3025.0, 3525.0, 4025.0, 4525.0, 5025.0, 5525.0, 6025.0, 6525.0, 7025.0, 6525.0, 6025.0, 5525.0, 5025.0, 4525.0, 4025.0, 3525.0, 3025.0, 2525.0, 2025.0, 1525.0, 1025.0, 525.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0], "labels": {"c": "#1 Bear Call Spread (7,130/7,180C)", "p": "#2 Bear Put Spread (7,050/6,975P)", "bwb": "#3 Credit Put BWB (7,010/6,940/6,830P)"}, "spot_marker": "7065"};
+const rawData = [{"date": "11/23/26", "ratio": 1.317, "r_ema8": 1.345, "r_ema21": 1.413, "vix9d_vix": 1.04, "rv21": 31.3, "spx": 7237.17, "s_ema8": 7273.1, "s_ema21": 7435.0, "vix_vix3": 1.04, "vix": 26.62}, {"date": "11/24/26", "ratio": 1.328, "r_ema8": 1.342, "r_ema21": 1.405, "vix9d_vix": 1.01, "rv21": 31.2, "spx": 7201.09, "s_ema8": 7257.1, "s_ema21": 7413.7, "vix_vix3": 1.03, "vix": 26.36}, {"date": "11/25/26", "ratio": 1.279, "r_ema8": 1.328, "r_ema21": 1.394, "vix9d_vix": 1.05, "rv21": 31.0, "spx": 7182.78, "s_ema8": 7240.6, "s_ema21": 7392.7, "vix_vix3": 1.08, "vix": 28.29}, {"date": "11/27/26", "ratio": 1.345, "r_ema8": 1.331, "r_ema21": 1.389, "vix9d_vix": 1.01, "rv21": 31.6, "spx": 7297.49, "s_ema8": 7253.2, "s_ema21": 7384.1, "vix_vix3": 1.0, "vix": 23.81}, {"date": "11/30/26", "ratio": 1.409, "r_ema8": 1.349, "r_ema21": 1.391, "vix9d_vix": 1.04, "rv21": 31.8, "spx": 7344.73, "s_ema8": 7273.6, "s_ema21": 7380.5, "vix_vix3": 0.97, "vix": 21.96}, {"date": "12/01/26", "ratio": 1.462, "r_ema8": 1.374, "r_ema21": 1.398, "vix9d_vix": 1.01, "rv21": 31.5, "spx": 7404.2, "s_ema8": 7302.6, "s_ema21": 7382.6, "vix_vix3": 0.93, "vix": 19.26}, {"date": "12/02/26", "ratio": 1.502, "r_ema8": 1.402, "r_ema21": 1.407, "vix9d_vix": 0.97, "rv21": 31.4, "spx": 7401.26, "s_ema8": 7324.5, "s_ema21": 7384.3, "vix_vix3": 0.91, "vix": 18.38}, {"date": "12/03/26", "ratio": 1.492, "r_ema8": 1.422, "r_ema21": 1.415, "vix9d_vix": 0.97, "rv21": 31.4, "spx": 7405.98, "s_ema8": 7342.6, "s_ema21": 7386.3, "vix_vix3": 0.91, "vix": 18.46}, {"date": "12/04/26", "ratio": 1.43, "r_ema8": 1.424, "r_ema21": 1.416, "vix9d_vix": 1.04, "rv21": 31.1, "spx": 7297.07, "s_ema8": 7332.5, "s_ema21": 7378.2, "vix_vix3": 0.96, "vix": 21.67}, {"date": "12/07/26", "ratio": 1.392, "r_ema8": 1.417, "r_ema21": 1.414, "vix9d_vix": 1.09, "rv21": 27.3, "spx": 7222.54, "s_ema8": 7308.1, "s_ema21": 7364.0, "vix_vix3": 0.98, "vix": 23.26}, {"date": "12/08/26", "ratio": 1.424, "r_ema8": 1.418, "r_ema21": 1.415, "vix9d_vix": 1.07, "rv21": 27.3, "spx": 7257.08, "s_ema8": 7296.7, "s_ema21": 7354.3, "vix_vix3": 0.96, "vix": 21.83}, {"date": "12/09/26", "ratio": 1.452, "r_ema8": 1.426, "r_ema21": 1.418, "vix9d_vix": 1.05, "rv21": 25.9, "spx": 7258.07, "s_ema8": 7288.1, "s_ema21": 7345.6, "vix_vix3": 0.94, "vix": 20.73}, {"date": "12/10/26", "ratio": 1.34, "r_ema8": 1.407, "r_ema21": 1.411, "vix9d_vix": 1.08, "rv21": 27.6, "spx": 7046.57, "s_ema8": 7234.5, "s_ema21": 7318.4, "vix_vix3": 1.02, "vix": 26.23}, {"date": "12/11/26", "ratio": 1.357, "r_ema8": 1.396, "r_ema21": 1.406, "vix9d_vix": 1.0, "rv21": 27.1, "spx": 7066.17, "s_ema8": 7197.1, "s_ema21": 7295.5, "vix_vix3": 0.96, "vix": 23.25}, {"date": "12/14/26", "ratio": 1.349, "r_ema8": 1.385, "r_ema21": 1.401, "vix9d_vix": 1.03, "rv21": 27.3, "spx": 6984.58, "s_ema8": 7149.8, "s_ema21": 7267.2, "vix_vix3": 0.99, "vix": 24.99}];
+const payoffData = {"spots": [6720, 6725, 6730, 6735, 6740, 6745, 6750, 6755, 6760, 6765, 6770, 6775, 6780, 6785, 6790, 6795, 6800, 6805, 6810, 6815, 6820, 6825, 6830, 6835, 6840, 6845, 6850, 6855, 6860, 6865, 6870, 6875, 6880, 6885, 6890, 6895, 6900, 6905, 6910, 6915, 6920, 6925, 6930, 6935, 6940, 6945, 6950, 6955, 6960, 6965, 6970, 6975, 6980, 6985, 6990, 6995, 7000, 7005, 7010, 7015, 7020, 7025, 7030, 7035, 7040, 7045, 7050, 7055, 7060, 7065, 7070, 7075, 7080, 7085, 7090, 7095, 7100, 7105, 7110, 7115, 7120, 7125, 7130, 7135, 7140], "bear_call": [1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1850.0, 1350.0, 850.0, 350.0, -150.0, -650.0, -1150.0, -1650.0, -2150.0, -2650.0, -3150.0, -3150.0, -3150.0, -3150.0, -3150.0, -3150.0, -3150.0, -3150.0, -3150.0], "bear_put": [4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4635.0, 4135.0, 3635.0, 3135.0, 2635.0, 2135.0, 1635.0, 1135.0, 635.0, 135.0, -365.0, -865.0, -1365.0, -1865.0, -2365.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0, -2865.0], "put_bwb": [-3975.0, -3975.0, -3975.0, -3975.0, -3975.0, -3975.0, -3975.0, -3475.0, -2975.0, -2475.0, -1975.0, -1475.0, -975.0, -475.0, 25.0, 525.0, 1025.0, 1525.0, 2025.0, 2525.0, 3025.0, 3525.0, 4025.0, 4525.0, 5025.0, 5525.0, 6025.0, 6525.0, 7025.0, 6525.0, 6025.0, 5525.0, 5025.0, 4525.0, 4025.0, 3525.0, 3025.0, 2525.0, 2025.0, 1525.0, 1025.0, 525.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0, 25.0], "labels": {"c": "#1 Bear Call Spread (7,050/7,100C)", "p": "#2 Bear Put Spread (6,970/6,895P)", "bwb": "#3 Credit Put BWB (6,930/6,860/6,750P)"}, "spot_marker": "6985"};
 const labels = rawData.map(d => d.date);
 
 Chart.defaults.color = '#8b949e';
@@ -195,8 +195,8 @@ new Chart(document.getElementById('pillar1Chart'), {
     labels,
     datasets: [
       { label: 'VIXM/VIXY Ratio', data: rawData.map(d => d.ratio), borderColor: '#58a6ff', borderWidth: 2, pointRadius: 3, tension: 0.2 },
-      { label: '8d EMA (1.396)', data: rawData.map(d => d.r_ema8), borderColor: '#3fb950', borderWidth: 2.5, pointRadius: 2, tension: 0.2 },
-      { label: '21d EMA (1.406)', data: rawData.map(d => d.r_ema21), borderColor: '#ff4d4f', borderWidth: 2.5, borderDash: [5, 5], pointRadius: 2, tension: 0.2 }
+      { label: '8d EMA (1.385)', data: rawData.map(d => d.r_ema8), borderColor: '#3fb950', borderWidth: 2.5, pointRadius: 2, tension: 0.2 },
+      { label: '21d EMA (1.401)', data: rawData.map(d => d.r_ema21), borderColor: '#ff4d4f', borderWidth: 2.5, borderDash: [5, 5], pointRadius: 2, tension: 0.2 }
     ]
   },
   options: { responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false } }
@@ -220,9 +220,9 @@ new Chart(document.getElementById('pillar2Chart'), {
       annotation: {
         annotations: {
           lowLine: {
-            type: 'line', yMin: 6910.39, yMax: 6910.39,
+            type: 'line', yMin: 6984.58, yMax: 6984.58,
             borderColor: 'rgba(88, 166, 255, 0.7)', borderWidth: 1.5, borderDash: [6, 4],
-            label: { display: true, content: 'Window Low (6,910.39)', position: 'end', backgroundColor: 'rgba(88,166,255,0.75)', font: { size: 10 } }
+            label: { display: true, content: 'Window Low (6,984.58)', position: 'end', backgroundColor: 'rgba(88,166,255,0.75)', font: { size: 10 } }
           }
         }
       }
