@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-13 09:16 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-14 08:30 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,066.17 | VIX 23.25 (-2.98, IV Pctl: 85th) | RV21: 27.1%
+- Spot / VIX / RV21: 7,066.17 | VIX 23.28 (+0.03, IV Pctl: 85th) | RV21: 27.1%
 - Base Case Regime: Negative Gamma + Crowded Hedging: Fragile, Put Walls Are Magnets
-- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-2.21B vs. Multi: $-81.18B)
-- Vanna & Charm: INACTIVE: Normal Positioning | Charm: Put Buyback Bid (Near Put Wall)
-- Net Dealer GEX: $-81.18B (80% Negative Gamma)
+- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-3.88B vs. Multi: $-94.9B)
+- Vanna & Charm: BREACHED: Put Wall Vacuum Active | Charm: Balanced Pin (Mid-Range)
+- Net Dealer GEX: $-94.9B (77% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7075 (73.1M), 7110 (18.1M)
-- Gamma Flip Level: 7,229.36
-- Primary Support (Put Walls): 7060 (282.4M), 7075 (243.3M)
+- Primary Resistance (Call Walls): 7050 (460.9M), 7075 (137.6M)
+- Gamma Flip Level: 7,413.50
+- Primary Support (Put Walls): 7075 (1228.0M), 7060 (1128.2M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
-- Primary 0DTE Structure [2026-12-14 (1DTE)]: Bullish Put Credit Spread (15-pt Width) [PASS]
-  * Strikes: 7060/7045 | Mid Price: $5.56 Credit | Net Delta: +0.06Δ
-  * Max Profit: $556 | Max Risk: $944 | Breakeven: 7,054.44
-  * Rationale: Anchored at 7060 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 7060 Put Wall.
-- Base Case Invalidation: Reclaim and hold above the gamma flip (7,242.82).
+- Primary 0DTE Structure [2026-12-14 (0DTE)]: Bearish Put Debit Spread (15-pt Width) [PASS]
+  * Strikes: 7060/7075 | Mid Price: $5.25 Debit | Net Delta: -0.28Δ
+  * Max Profit: $975 | Max Risk: $525 | Breakeven: 7,069.75
+  * Rationale: Dealers sell futures below breached 7075 Put Wall. | Invalidation: Reclaim and 15m hold above 7075.
+- Base Case Invalidation: Reclaim and hold above the gamma flip (7,136.83).
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
