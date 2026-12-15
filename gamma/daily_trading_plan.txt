@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-15 08:55 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-15 09:00 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,006.46 | VIX 23.91 (-0.70, IV Pctl: 87th) | RV21: 27.3%
+- Spot / VIX / RV21: 7,011.94 | VIX 23.63 (-0.98, IV Pctl: 86th) | RV21: 27.3%
 - Base Case Regime: Negative Gamma + Crowded Hedging: Fragile, Put Walls Are Magnets
-- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-4.17B vs. Multi: $-101.46B)
-- Vanna & Charm: INACTIVE: Normal Positioning | Charm: Balanced Pin (Mid-Range)
-- Net Dealer GEX: $-101.46B (78% Negative Gamma)
+- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-3.92B vs. Multi: $-103.22B)
+- Vanna & Charm: INACTIVE: Normal Positioning | Charm: Call Unwind Drag (Near Call Wall)
+- Net Dealer GEX: $-103.22B (78% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7015 (255.6M), 7020 (183.2M)
-- Gamma Flip Level: 7,006.46
-- Primary Support (Put Walls): 7000 (1449.2M), 6980 (510.6M)
+- Primary Resistance (Call Walls): 7015 (273.0M), 7020 (199.8M)
+- Gamma Flip Level: 7,011.94
+- Primary Support (Put Walls): 7000 (1502.8M), 7015 (509.4M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
 - Primary 0DTE Structure [2026-12-15 (0DTE)]: Bullish Put Credit Spread (15-pt Width) [PASS]
-  * Strikes: 7000/6985 | Mid Price: $6.35 Credit | Net Delta: +0.17Δ
-  * Max Profit: $635 | Max Risk: $865 | Breakeven: 6,993.65
+  * Strikes: 7000/6985 | Mid Price: $4.40 Credit | Net Delta: +0.15Δ
+  * Max Profit: $440 | Max Risk: $1,060 | Breakeven: 6,995.60
   * Rationale: Anchored at 7000 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 7000 Put Wall.
-- Base Case Invalidation: Reclaim and hold above the gamma flip (7,076.52).
+- Base Case Invalidation: Reclaim and hold above the gamma flip (7,082.06).
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
