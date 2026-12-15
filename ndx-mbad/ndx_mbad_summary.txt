@@ -1,32 +1,35 @@
 ======================================================================
-NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-15 | Run: 2026-12-15 14:55:08
+NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-15 | Run: 2026-12-15 15:00:07
 ======================================================================
 
-1. MULTI-DAY SWING REGIME: BEARISH DISTRIBUTION
-   - NDX > 20-Day SMA:  25.7%
-   - NDX > 50-Day SMA:  22.8%
-   - McClellan Osc:     -5.3  (> +60 Overbought Thrust | < -60 Oversold Washout)
-   - 5D QQQ vs QQQE:    +0.49%  (Positive = Cap-Weight Leading | Negative = Broad Rotation)
+*** ACTIVE REGIME FLIP ALERTS ***
+   [!] INTRADAY REGIME FLIP: ROTATIONAL / CHOP -> BROAD TREND DOWN
 
-2. INTRADAY NQ EXECUTION PULSE: ROTATIONAL / CHOP
-   - NQ Read:           Two-sided breadth; trade range extremes and VWAP mean reversion.
-   - Net Adv / Dec:     -33 (34 Adv / 67 Dec) | 15m Velocity: -14
-   - Stocks > VWAP:     10.9%
-   - Top-10 vs Bot-91:  Top 10 Avg -0.45% vs Bot 91 Avg -0.61% (Spread: +0.16%)
-   - 1D QQQ vs QQQE:    QQQ -0.47% vs QQQE -0.61% (Spread: +0.14%)
-   - Outlier Filter:    Kurtosis 0.56 | Skew 0.65 (> 5.0 signals single-stock earnings distortion)
+1. MULTI-DAY SWING REGIME: BEARISH DISTRIBUTION
+   - NDX > 20-Day SMA:  24.8%
+   - NDX > 50-Day SMA:  21.8%
+   - McClellan Osc:     -5.8  (> +60 Overbought Thrust | < -60 Oversold Washout)
+   - 5D QQQ vs QQQE:    +0.38%  (Positive = Cap-Weight Leading | Negative = Broad Rotation)
+
+2. INTRADAY NQ EXECUTION PULSE: BROAD TREND DOWN
+   - NQ Read:           Favor bounce shorts below VWAP; avoid catching knives.
+   - Net Adv / Dec:     -39 (31 Adv / 70 Dec) | 15m Velocity: -20
+   - Stocks > VWAP:     9.9%
+   - Top-10 vs Bot-91:  Top 10 Avg -0.65% vs Bot 91 Avg -0.85% (Spread: +0.21%)
+   - 1D QQQ vs QQQE:    QQQ -0.75% vs QQQE -0.78% (Spread: +0.03%)
+   - Outlier Filter:    Kurtosis 1.13 | Skew 0.74 (> 5.0 signals single-stock earnings distortion)
 
 3. TOP 5 NDX LEADERS (1D %)
-   - DDOG  (Bottom 91):  +6.39% | 5D:  -0.98% | $Vol: $0.97B
-   - CRWV  (Bottom 91):  +4.37% | 5D:  -8.07% | $Vol: $1.92B
-   - ARM   (Bottom 91):  +3.91% | 5D:  +3.36% | $Vol: $0.58B
-   - ALAB  (Bottom 91):  +3.33% | 5D:  +5.29% | $Vol: $0.42B
-   - CEG   (Bottom 91):  +2.94% | 5D:  +1.18% | $Vol: $0.95B
+   - DDOG  (Bottom 91):  +6.37% | 5D:  -0.94% | $Vol: $1.07B
+   - CRWV  (Bottom 91):  +4.27% | 5D:  -8.06% | $Vol: $1.99B
+   - ARM   (Bottom 91):  +3.00% | 5D:  +1.95% | $Vol: $0.62B
+   - CEG   (Bottom 91):  +2.77% | 5D:  +0.92% | $Vol: $0.98B
+   - SHOP  (Bottom 91):  +2.75% | 5D: +11.65% | $Vol: $2.08B
 
 4. BOTTOM 5 NDX LAGGARDS (1D %)
-   - ORLY  (Bottom 91):  -4.56% | 5D:  -4.65% | $Vol: $0.35B
-   - TRI   (Bottom 91):  -4.19% | 5D: -10.77% | $Vol: $0.12B
-   - SNDK  (Bottom 91):  -4.05% | 5D:  -7.66% | $Vol: $6.96B
-   - ADSK  (Bottom 91):  -4.01% | 5D:  -9.86% | $Vol: $0.29B
-   - MRNA  (Bottom 91):  -3.71% | 5D: -14.61% | $Vol: $1.03B
+   - SNDK  (Bottom 91):  -4.60% | 5D:  -8.20% | $Vol: $7.12B
+   - ORLY  (Bottom 91):  -4.55% | 5D:  -4.67% | $Vol: $0.38B
+   - TRI   (Bottom 91):  -4.08% | 5D: -10.77% | $Vol: $0.13B
+   - MSTR  (Bottom 91):  -3.96% | 5D: -11.96% | $Vol: $1.40B
+   - ADSK  (Bottom 91):  -3.90% | 5D:  -9.67% | $Vol: $0.31B
 ======================================================================
