@@ -1,24 +1,24 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-15 08:40 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-15 08:45 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
 - Spot / VIX / RV21: 6,984.58 | VIX 23.48 (-1.13, IV Pctl: 85th) | RV21: 27.3%
 - Base Case Regime: Negative Gamma + Crowded Hedging: Fragile, Put Walls Are Magnets
-- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-4.94B vs. Multi: $-143.14B)
-- Vanna & Charm: INACTIVE: Normal Positioning | Charm: Put Buyback Bid (Near Put Wall)
-- Net Dealer GEX: $-143.14B (84% Negative Gamma)
+- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-3.13B vs. Multi: $-129.01B)
+- Vanna & Charm: BREACHED: Put Wall Vacuum Active | Charm: Put Buyback Bid (Near Put Wall)
+- Net Dealer GEX: $-129.01B (87% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7015 (117.2M), 7020 (85.5M)
-- Gamma Flip Level: 7,300.84
-- Primary Support (Put Walls): 6980 (1350.1M), 7000 (994.8M)
+- Primary Resistance (Call Walls): 7020 (85.9M), 7000 (14.2M)
+- Gamma Flip Level: 7,218.90
+- Primary Support (Put Walls): 7000 (1000.6M), 6980 (525.4M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
-- Primary 0DTE Structure [2026-12-15 (0DTE)]: Bullish Put Credit Spread (15-pt Width) [PASS]
-  * Strikes: 6980/6965 | Mid Price: $2.70 Credit | Net Delta: +0.22Δ
-  * Max Profit: $270 | Max Risk: $1,230 | Breakeven: 6,977.30
-  * Rationale: Anchored at 6980 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 6980 Put Wall.
+- Primary 0DTE Structure [2026-12-15 (0DTE)]: Bearish Put Debit Spread (15-pt Width) [PASS]
+  * Strikes: 6985/7000 | Mid Price: $6.38 Debit | Net Delta: -0.13Δ
+  * Max Profit: $862 | Max Risk: $638 | Breakeven: 6,993.62
+  * Rationale: Dealers sell futures below breached 7000 Put Wall. | Invalidation: Reclaim and 15m hold above 7000.
 - Base Case Invalidation: Reclaim and hold above the gamma flip (7,054.43).
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
