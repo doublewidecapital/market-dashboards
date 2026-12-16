@@ -1,23 +1,23 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-16 08:30 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-16 08:35 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 6,893.46 | VIX 24.48 (-0.92, IV Pctl: 88th) | RV21: 27.7%
+- Spot / VIX / RV21: 6,893.46 | VIX 24.51 (-0.89, IV Pctl: 88th) | RV21: 27.7%
 - Base Case Regime: Negative Gamma + Crowded Hedging: Fragile, Put Walls Are Magnets
-- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-1.42B vs. Multi: $-93.12B)
+- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-1.43B vs. Multi: $-93.52B)
 - Vanna & Charm: INACTIVE: Normal Positioning | Charm: Put Buyback Bid (Near Put Wall)
-- Net Dealer GEX: $-93.12B (81% Negative Gamma)
+- Net Dealer GEX: $-93.52B (81% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 6975 (22.0M), 6950 (6.6M)
+- Primary Resistance (Call Walls): 6975 (22.7M), 6950 (6.6M)
 - Gamma Flip Level: 6,893.46
-- Primary Support (Put Walls): 6860 (211.8M), 6880 (143.9M)
+- Primary Support (Put Walls): 6860 (211.0M), 6880 (146.6M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
 - Primary 0DTE Structure [2026-12-16 (0DTE)]: Bullish Put Credit Spread (15-pt Width) [PASS]
-  * Strikes: 6860/6845 | Mid Price: $1.70 Credit | Net Delta: +0.05Δ
-  * Max Profit: $170 | Max Risk: $1,330 | Breakeven: 6,858.30
+  * Strikes: 6860/6845 | Mid Price: $1.80 Credit | Net Delta: +0.05Δ
+  * Max Profit: $180 | Max Risk: $1,320 | Breakeven: 6,858.20
   * Rationale: Anchored at 6860 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 6860 Put Wall.
 - Base Case Invalidation: Reclaim and hold above the gamma flip (6,962.39).
 
