@@ -1,20 +1,20 @@
 ======================================================================
-NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-15 | Run: 2026-12-15 15:15:08
+NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-15 | Run: 2026-12-16 08:30:17
 ======================================================================
 
 1. MULTI-DAY SWING REGIME: BEARISH DISTRIBUTION
    - NDX > 20-Day SMA:  24.8%
    - NDX > 50-Day SMA:  21.8%
-   - McClellan Osc:     -5.7  (> +60 Overbought Thrust | < -60 Oversold Washout)
+   - McClellan Osc:     -5.6  (> +60 Overbought Thrust | < -60 Oversold Washout)
    - 5D QQQ vs QQQE:    +0.34%  (Positive = Cap-Weight Leading | Negative = Broad Rotation)
 
 2. INTRADAY NQ EXECUTION PULSE: BROAD TREND DOWN
    - NQ Read:           Favor bounce shorts below VWAP; avoid catching knives.
    - Net Adv / Dec:     -39 (31 Adv / 70 Dec) | 15m Velocity: -20
    - Stocks > VWAP:     7.9%
-   - Top-10 vs Bot-91:  Top 10 Avg -0.77% vs Bot 91 Avg -0.93% (Spread: +0.16%)
+   - Top-10 vs Bot-91:  Top 10 Avg -0.77% vs Bot 91 Avg -0.92% (Spread: +0.15%)
    - 1D QQQ vs QQQE:    QQQ -0.86% vs QQQE -0.85% (Spread: -0.01%)
-   - Outlier Filter:    Kurtosis 1.21 | Skew 0.76 (> 5.0 signals single-stock earnings distortion)
+   - Outlier Filter:    Kurtosis 1.24 | Skew 0.77 (> 5.0 signals single-stock earnings distortion)
 
 3. TOP 5 NDX LEADERS (1D %)
    - DDOG  (Bottom 91):  +6.28% | 5D:  -0.98% | $Vol: $1.11B
@@ -25,7 +25,7 @@ NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-15 | Run: 2026-12-15 15:15
 
 4. BOTTOM 5 NDX LAGGARDS (1D %)
    - SNDK  (Bottom 91):  -4.61% | 5D:  -8.20% | $Vol: $7.19B
-   - ORLY  (Bottom 91):  -4.60% | 5D:  -4.71% | $Vol: $0.40B
+   - ORLY  (Bottom 91):  -4.60% | 5D:  -4.71% | $Vol: $0.41B
    - TRI   (Bottom 91):  -4.28% | 5D: -10.82% | $Vol: $0.14B
    - ADSK  (Bottom 91):  -3.95% | 5D:  -9.67% | $Vol: $0.33B
    - MSTR  (Bottom 91):  -3.93% | 5D: -11.86% | $Vol: $1.43B
