@@ -12,7 +12,7 @@
   .header-right { display: flex; align-items: center; gap: 10px; }
   .timer-pill { padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; background: #1f2937; color: #93c5fd; border: 1px solid #374151; }
   .regime-pill { padding: 6px 14px; border-radius: 6px; font-weight: 700; font-size: 12px; background-color: #ef444422; color: #ef4444; border: 1px solid #ef4444; }
-  .nq-pill { padding: 6px 14px; border-radius: 6px; font-weight: 700; font-size: 12px; background-color: #3b82f622; color: #3b82f6; border: 1px solid #3b82f6; }
+  .nq-pill { padding: 6px 14px; border-radius: 6px; font-weight: 700; font-size: 12px; background-color: #10b98122; color: #10b981; border: 1px solid #10b981; }
   .alert-banner { background: #7f1d1d; border: 1px solid #ef4444; color: #fecaca; padding: 14px 18px; border-radius: 8px; margin-bottom: 20px; animation: pulseBorder 2s infinite; }
   .alert-title { font-weight: 800; font-size: 14px; color: #ffffff; margin-bottom: 6px; letter-spacing: 0.5px; }
   .alert-banner ul { margin: 0; padding-left: 20px; font-size: 13px; }
@@ -49,52 +49,52 @@
 <div class="header">
   <div>
     <h1>NDX Stock-Level Dashboard</h1>
-    <div class="sub">Session: 2026-12-16 | Updated: 2026-12-16 14:50:07 | Config: ndx_config.json (101 Stocks)</div>
+    <div class="sub">Session: 2026-12-16 | Updated: 2026-12-16 14:55:07 | Config: ndx_config.json (101 Stocks)</div>
   </div>
   <div class="header-right">
     <button id="audioToggleBtn" class="btn-muted" onclick="toggleAudio()">Sound Alerts: ON</button>
     <div class="timer-pill" id="countdownPill">Auto-Refresh: 300s</div>
-    <div class="nq-pill">NQ: BROAD ROTATION UP</div>
+    <div class="nq-pill">NQ: BROAD TREND UP</div>
     <div class="regime-pill">SWING: BEARISH DISTRIBUTION</div>
   </div>
 </div>
 
 
         <div class="alert-banner" id="alertBanner">
-          <div class="alert-title">REGIME FLIP DETECTED (2026-12-16 14:50:07)</div>
-          <ul><li>INTRADAY REGIME FLIP: BROAD TREND UP -> BROAD ROTATION UP</li></ul>
+          <div class="alert-title">REGIME FLIP DETECTED (2026-12-16 14:55:07)</div>
+          <ul><li>INTRADAY REGIME FLIP: BROAD ROTATION UP -> BROAD TREND UP</li></ul>
         </div>
         
 
 <div class="kpi-grid">
   <div class="card">
     <div class="card-title">Intraday Net Adv / Dec</div>
-    <div class="card-val" style="color: #10b981;">+29</div>
-    <div class="card-sub">65 Advancing / 36 Declining | 15m Delta: -16</div>
+    <div class="card-val" style="color: #10b981;">+42</div>
+    <div class="card-sub">71 Advancing / 29 Declining | 15m Delta: +5</div>
   </div>
   <div class="card">
     <div class="card-title">Top-10 vs Bottom-91 Spread</div>
-    <div class="card-val">-1.12%</div>
-    <div class="card-sub">Top 10: +1.15% | Bot 91: +2.27% | Kurtosis: 0.87</div>
+    <div class="card-val">-1.13%</div>
+    <div class="card-sub">Top 10: +1.38% | Bot 91: +2.52% | Kurtosis: 0.8</div>
   </div>
   <div class="card">
     <div class="card-title">QQQ vs QQQE Cap/Equal Spread</div>
     <div class="card-val">+0.43%</div>
-    <div class="card-sub">1D QQQ: +2.22% vs QQQE: +1.79% | 5D Spread: +0.97%</div>
+    <div class="card-sub">1D QQQ: +2.44% vs QQQE: +2.01% | 5D Spread: +0.97%</div>
   </div>
   <div class="card">
     <div class="card-title">Swing & Intraday Breadth</div>
-    <div class="card-val">77.2% > VWAP</div>
-    <div class="card-sub">&gt;20D SMA: 35.6% | &gt;50D SMA: 25.7% | McClellan: -3.1</div>
+    <div class="card-val">84.2% > VWAP</div>
+    <div class="card-sub">&gt;20D SMA: 37.6% | &gt;50D SMA: 26.7% | McClellan: -2.7</div>
   </div>
 </div>
 
 <div class="chart-grid">
   <div class="chart-box"><div style="height:340px; width:100%;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
-        <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="d7100e39-cba8-4b1c-be61-c66987acad2b" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("d7100e39-cba8-4b1c-be61-c66987acad2b")) {                    Plotly.newPlot(                        "d7100e39-cba8-4b1c-be61-c66987acad2b",                        [{"fill":"tozeroy","fillcolor":"rgba(16, 185, 129, 0.12)","line":{"color":"#10b981","width":2.5},"name":"Cum Net $Vol ($B)","x":["09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50"],"y":[0.0,-2.036,-5.928,-9.126,-11.574,-11.522,-10.167,-3.528,-2.885,-3.84,-7.374,-22.129,-26.499,-26.556,-28.882,-26.771,-26.464,-28.646,-31.719,-32.929,-31.037,-25.945,-27.078,-66.09,-64.654,-63.507,-60.865,-55.074,-89.423,-97.888,-95.988,-98.391,-96.695,-98.193,-111.351,-112.665,-111.359,-110.138,-108.694,-109.023,-109.453,-110.048,-110.678,-110.795,-110.435,-111.186,-110.145,-108.47,-107.972,-98.763,-75.869,-72.426,-73.057,-65.063,-66.55,-64.688,-63.854,-65.078,-64.755,-63.943,-64.142,-65.293,-66.335,-64.905,-70.742,-68.793,-67.27,-68.656,-67.74,-66.314,-65.908,-63.87,-65.874,-64.221,-65.607,-67.286,-67.286],"type":"scatter","xaxis":"x","yaxis":"y"},{"line":{"color":"#f8fafc","width":2},"name":"NQ Price","x":["09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50"],"y":[26395.75,26383.25,26306.25,26237.25,26199.25,26211.25,26264.0,26390.5,26372.75,26368.75,26329.75,26294.0,26260.25,26259.25,26202.5,26257.5,26270.0,26220.25,26130.0,26106.5,26140.75,26175.25,26159.25,26111.25,26134.75,26166.75,26269.75,26304.25,26279.75,26280.0,26334.75,26277.5,26315.5,26277.75,26273.25,26235.5,26264.25,26300.0,26346.0,26338.75,26337.5,26326.75,26296.0,26298.25,26313.25,26276.0,26302.25,26301.75,26306.0,26396.5,26399.25,26534.0,26516.25,26552.0,26529.25,26568.0,26570.75,26547.5,26543.25,26558.75,26545.0,26525.75,26507.75,26533.5,26524.75,26578.0,26593.5,26568.0,26586.5,26610.5,26610.75,26631.75,26596.75,26615.75,26609.25,26609.25,26609.25],"type":"scatter","xaxis":"x","yaxis":"y2"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"xaxis":{"anchor":"y","domain":[0.0,0.94]},"yaxis":{"anchor":"x","domain":[0.0,1.0],"title":{"text":"Net $Vol ($B)"}},"yaxis2":{"anchor":"x","overlaying":"y","side":"right","title":{"text":"NQ"},"tickformat":",.0f"},"margin":{"l":40,"r":40,"t":45,"b":35},"legend":{"orientation":"h","y":1.12,"x":0},"title":{"text":"Intraday Institutional Dollar Flow vs. NQ Price"},"paper_bgcolor":"#111827","plot_bgcolor":"#111827","height":340},                        {"responsive": true}                    )                };            </script>        </div></div>
-  <div class="chart-box"><div style="height:340px; width:100%;">                            <div id="68626d61-a7ed-43e4-9cd8-f9dfcfb78643" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("68626d61-a7ed-43e4-9cd8-f9dfcfb78643")) {                    Plotly.newPlot(                        "68626d61-a7ed-43e4-9cd8-f9dfcfb78643",                        [{"line":{"color":"#3b82f6","width":2.5},"name":"% Stocks \u003e VWAP","x":["09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50"],"y":[0.0,42.6,27.7,24.8,19.8,27.7,34.7,68.3,63.4,56.4,53.5,47.5,45.5,46.5,40.6,46.5,51.5,44.6,35.6,41.6,45.5,47.5,40.6,42.6,46.5,50.5,65.3,71.3,68.3,65.3,74.3,65.3,69.3,60.4,62.4,56.4,60.4,65.3,70.3,71.3,69.3,67.3,66.3,66.3,66.3,62.4,62.4,65.3,65.3,74.3,73.3,95.0,94.1,93.1,93.1,97.0,95.0,96.0,96.0,95.0,93.1,88.1,86.1,83.2,82.2,89.1,91.1,91.1,88.1,89.1,86.1,90.1,85.1,89.1,83.2,77.2,77.2],"type":"scatter","xaxis":"x","yaxis":"y"},{"marker":{"color":"rgba(168, 85, 247, 0.35)"},"name":"Net Adv\u002fDec","x":["09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50"],"y":[-5,-3,1,-15,-15,-13,-11,-1,-3,-7,-3,1,5,7,7,9,7,17,11,3,7,9,5,13,22,26,37,44,41,43,43,43,51,47,49,42,45,45,53,49,49,49,41,41,39,39,39,39,39,39,39,49,45,49,50,49,47,50,49,51,49,47,36,41,41,47,49,51,47,49,47,49,49,45,37,33,29],"type":"bar","xaxis":"x","yaxis":"y2"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"xaxis":{"anchor":"y","domain":[0.0,0.94]},"yaxis":{"anchor":"x","domain":[0.0,1.0],"range":[0,100]},"yaxis2":{"anchor":"x","overlaying":"y","side":"right"},"shapes":[{"line":{"color":"#6b7280","dash":"dash"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":50,"y1":50,"yref":"y"}],"margin":{"l":40,"r":40,"t":45,"b":35},"legend":{"orientation":"h","y":1.12,"x":0},"title":{"text":"Intraday Participation: % Above VWAP & Net A\u002fD"},"paper_bgcolor":"#111827","plot_bgcolor":"#111827","height":340},                        {"responsive": true}                    )                };            </script>        </div></div>
-  <div class="chart-box"><div style="height:320px; width:100%;">                            <div id="7f51ca73-086a-42ee-8d4c-566638593d39" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("7f51ca73-086a-42ee-8d4c-566638593d39")) {                    Plotly.newPlot(                        "7f51ca73-086a-42ee-8d4c-566638593d39",                        [{"marker":{"color":["#10b981","#10b981","#ef4444","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#ef4444","#ef4444","#10b981","#10b981","#10b981","#10b981","#10b981","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#ef4444","#ef4444","#10b981","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444"]},"name":"McClellan Osc","x":["2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16"],"y":[0.5,1.7,-0.4,0.7,1.6,2.5,2.0,0.1,1.5,2.3,2.1,2.6,0.7,0.8,1.0,2.4,-1.7,-1.8,1.9,0.3,3.6,1.5,0.5,-2.5,-5.0,-4.4,-7.8,-9.8,-4.2,-3.3,-1.9,2.8,2.4,4.4,3.6,3.1,1.6,-0.6,-0.3,0.6,-4.0,-2.5,-4.3,-5.6,-3.1],"type":"bar"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"shapes":[{"line":{"color":"#f59e0b","dash":"dot"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":60,"y1":60,"yref":"y"},{"line":{"color":"#3b82f6","dash":"dot"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":-60,"y1":-60,"yref":"y"}],"margin":{"l":40,"r":25,"t":45,"b":35},"title":{"text":"Multi-Day Swing Timing: NDX McClellan Oscillator"},"paper_bgcolor":"#111827","plot_bgcolor":"#111827","height":320},                        {"responsive": true}                    )                };            </script>        </div></div>
-  <div class="chart-box"><div style="height:320px; width:100%;">                            <div id="bdf4e834-a8aa-4661-bee5-3976dc4d0937" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("bdf4e834-a8aa-4661-bee5-3976dc4d0937")) {                    Plotly.newPlot(                        "bdf4e834-a8aa-4661-bee5-3976dc4d0937",                        [{"marker":{"color":["#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981"]},"orientation":"h","text":["-5.56%","-5.50%","-3.14%","-2.13%","-1.21%","-1.10%","-1.08%","-1.03%","-0.98%","-0.97%","+9.04%","+9.16%","+9.64%","+9.80%","+10.41%","+10.63%","+10.99%","+11.69%","+11.71%","+14.74%"],"textposition":"auto","x":{"dtype":"f8","bdata":"PQrXo3A9FsAAAAAAAAAWwB+F61G4HgnACtejcD0KAcBcj8L1KFzzv5qZmZmZmfG\u002fSOF6FK5H8b97FK5H4Xrwv1yPwvUoXO+\u002fCtejcD0K778UrkfhehQiQFK4HoXrUSJASOF6FK5HI0CamZmZmZkjQFK4HoXr0SRAw\u002fUoXI9CJUB7FK5H4folQOF6FK5HYSdA7FG4HoVrJ0B7FK5H4XotQA=="},"y":["RKLB","MSTR","TTWO","SBUX","MDLZ","PDD","TRI","DASH","TMUS","PEP","MPWR","LRCX","ARM","TER","AMD","WDC","STX","ALAB","SNDK","CRWV"],"type":"bar"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"margin":{"l":55,"r":25,"t":45,"b":35},"title":{"text":"NDX Extremes: Top 10 Leaders & Bottom 10 Laggards (1D %)"},"paper_bgcolor":"#111827","plot_bgcolor":"#111827","height":320},                        {"responsive": true}                    )                };            </script>        </div></div>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="6316a34b-1509-49b7-b0b0-cb0dbf0bfdc7" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("6316a34b-1509-49b7-b0b0-cb0dbf0bfdc7")) {                    Plotly.newPlot(                        "6316a34b-1509-49b7-b0b0-cb0dbf0bfdc7",                        [{"fill":"tozeroy","fillcolor":"rgba(16, 185, 129, 0.12)","line":{"color":"#10b981","width":2.5},"name":"Cum Net $Vol ($B)","x":["09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50","15:55"],"y":[0.0,-2.036,-5.928,-9.126,-11.574,-11.522,-10.167,-3.528,-2.885,-3.84,-7.374,-22.129,-26.499,-26.556,-28.882,-26.771,-26.464,-28.646,-31.719,-32.929,-31.037,-25.945,-27.078,-66.09,-64.654,-63.507,-60.865,-55.074,-89.423,-97.888,-95.988,-98.391,-96.695,-98.193,-111.351,-112.665,-111.359,-110.138,-108.694,-109.023,-109.453,-110.048,-110.678,-110.795,-110.435,-111.186,-110.145,-108.47,-107.972,-98.763,-75.869,-72.426,-73.057,-65.063,-66.55,-64.688,-63.854,-65.078,-64.755,-63.943,-64.142,-65.293,-66.335,-64.905,-70.742,-68.793,-67.27,-68.656,-67.74,-66.314,-65.908,-63.87,-65.874,-64.221,-65.607,-67.286,-62.479,-62.479],"type":"scatter","xaxis":"x","yaxis":"y"},{"line":{"color":"#f8fafc","width":2},"name":"NQ Price","x":["09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50","15:55"],"y":[26395.75,26383.25,26306.25,26237.25,26199.25,26211.25,26264.0,26390.5,26372.75,26368.75,26329.75,26294.0,26260.25,26259.25,26202.5,26257.5,26270.0,26220.25,26130.0,26106.5,26140.75,26175.25,26159.25,26111.25,26134.75,26166.75,26269.75,26304.25,26279.75,26280.0,26334.75,26277.5,26315.5,26277.75,26273.25,26235.5,26264.25,26300.0,26346.0,26338.75,26337.5,26326.75,26296.0,26298.25,26313.25,26276.0,26302.25,26301.75,26306.0,26396.5,26399.25,26534.0,26516.25,26552.0,26529.25,26568.0,26570.75,26547.5,26543.25,26558.75,26545.0,26525.75,26507.75,26533.5,26524.75,26578.0,26593.5,26568.0,26586.5,26610.5,26610.75,26631.75,26596.75,26615.75,26589.75,26587.25,26587.25,26587.25],"type":"scatter","xaxis":"x","yaxis":"y2"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"xaxis":{"anchor":"y","domain":[0.0,0.94]},"yaxis":{"anchor":"x","domain":[0.0,1.0],"title":{"text":"Net $Vol ($B)"}},"yaxis2":{"anchor":"x","overlaying":"y","side":"right","title":{"text":"NQ"},"tickformat":",.0f"},"margin":{"l":40,"r":40,"t":45,"b":35},"legend":{"orientation":"h","y":1.12,"x":0},"title":{"text":"Intraday Institutional Dollar Flow vs. NQ Price"},"paper_bgcolor":"#111827","plot_bgcolor":"#111827","height":340},                        {"responsive": true}                    )                };            </script>        </div></div>
+  <div class="chart-box"><div style="height:340px; width:100%;">                            <div id="b8f1d24f-3cb3-4396-bb68-2b038ea27507" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("b8f1d24f-3cb3-4396-bb68-2b038ea27507")) {                    Plotly.newPlot(                        "b8f1d24f-3cb3-4396-bb68-2b038ea27507",                        [{"line":{"color":"#3b82f6","width":2.5},"name":"% Stocks \u003e VWAP","x":["09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50","15:55"],"y":[0.0,42.6,27.7,24.8,19.8,27.7,34.7,68.3,63.4,56.4,53.5,47.5,45.5,46.5,40.6,46.5,51.5,44.6,35.6,41.6,45.5,47.5,40.6,42.6,46.5,50.5,65.3,71.3,68.3,65.3,74.3,65.3,69.3,60.4,62.4,56.4,60.4,65.3,70.3,71.3,69.3,67.3,66.3,66.3,66.3,62.4,62.4,65.3,65.3,74.3,73.3,95.0,94.1,93.1,93.1,97.0,95.0,96.0,96.0,95.0,93.1,88.1,86.1,83.2,82.2,89.1,91.1,91.1,88.1,89.1,86.1,90.1,85.1,89.1,83.2,77.2,82.2,84.2],"type":"scatter","xaxis":"x","yaxis":"y"},{"marker":{"color":"rgba(168, 85, 247, 0.35)"},"name":"Net Adv\u002fDec","x":["09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50","15:55"],"y":[-5,-3,1,-15,-15,-13,-11,-1,-3,-7,-3,1,5,7,7,9,7,17,11,3,7,9,5,13,22,26,37,44,41,43,43,43,51,47,49,42,45,45,53,49,49,49,41,41,39,39,39,39,39,39,39,49,45,49,50,49,47,50,49,51,49,47,36,41,41,47,49,51,47,49,47,49,49,45,37,33,37,42],"type":"bar","xaxis":"x","yaxis":"y2"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"xaxis":{"anchor":"y","domain":[0.0,0.94]},"yaxis":{"anchor":"x","domain":[0.0,1.0],"range":[0,100]},"yaxis2":{"anchor":"x","overlaying":"y","side":"right"},"shapes":[{"line":{"color":"#6b7280","dash":"dash"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":50,"y1":50,"yref":"y"}],"margin":{"l":40,"r":40,"t":45,"b":35},"legend":{"orientation":"h","y":1.12,"x":0},"title":{"text":"Intraday Participation: % Above VWAP & Net A\u002fD"},"paper_bgcolor":"#111827","plot_bgcolor":"#111827","height":340},                        {"responsive": true}                    )                };            </script>        </div></div>
+  <div class="chart-box"><div style="height:320px; width:100%;">                            <div id="78b0eeb8-078c-4623-9dad-8cc31c8f737c" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("78b0eeb8-078c-4623-9dad-8cc31c8f737c")) {                    Plotly.newPlot(                        "78b0eeb8-078c-4623-9dad-8cc31c8f737c",                        [{"marker":{"color":["#10b981","#10b981","#ef4444","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#ef4444","#ef4444","#10b981","#10b981","#10b981","#10b981","#10b981","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#ef4444","#ef4444","#10b981","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444"]},"name":"McClellan Osc","x":["2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16"],"y":[0.5,1.7,-0.4,0.7,1.6,2.5,2.0,0.1,1.5,2.3,2.1,2.6,0.7,0.8,1.0,2.4,-1.7,-1.8,1.9,0.3,3.6,1.5,0.5,-2.5,-5.0,-4.4,-7.8,-9.8,-4.2,-3.3,-1.9,2.8,2.4,4.4,3.6,3.1,1.6,-0.6,-0.3,0.6,-4.0,-2.5,-4.3,-5.6,-2.7],"type":"bar"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"shapes":[{"line":{"color":"#f59e0b","dash":"dot"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":60,"y1":60,"yref":"y"},{"line":{"color":"#3b82f6","dash":"dot"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":-60,"y1":-60,"yref":"y"}],"margin":{"l":40,"r":25,"t":45,"b":35},"title":{"text":"Multi-Day Swing Timing: NDX McClellan Oscillator"},"paper_bgcolor":"#111827","plot_bgcolor":"#111827","height":320},                        {"responsive": true}                    )                };            </script>        </div></div>
+  <div class="chart-box"><div style="height:320px; width:100%;">                            <div id="4bf2100f-1fc2-447d-8bed-ff587099ecb3" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("4bf2100f-1fc2-447d-8bed-ff587099ecb3")) {                    Plotly.newPlot(                        "4bf2100f-1fc2-447d-8bed-ff587099ecb3",                        [{"marker":{"color":["#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#ef4444","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981","#10b981"]},"orientation":"h","text":["-5.58%","-4.96%","-2.86%","-1.98%","-1.15%","-1.07%","-1.00%","-1.00%","-0.99%","-0.89%","+9.05%","+9.54%","+10.08%","+10.20%","+10.32%","+11.01%","+11.10%","+11.73%","+11.98%","+15.01%"],"textposition":"auto","x":{"dtype":"f8","bdata":"UrgehetRFsDXo3A9CtcTwOF6FK5H4QbArkfhehSu\u002f79mZmZmZmbyvx+F61G4HvG\u002fAAAAAAAA8L8AAAAAAADwv65H4XoUru+\u002fexSuR+F67L+amZmZmRkiQBSuR+F6FCNAKVyPwvUoJEBmZmZmZmYkQKRwPQrXoyRAhetRuB4FJkAzMzMzMzMmQPYoXI\u002fCdSdA9ihcj8L1J0CF61G4HgUuQA=="},"y":["MSTR","RKLB","TTWO","SBUX","MDLZ","TMUS","PDD","SPCX","TRI","DASH","MPWR","NBIS","TER","ARM","AMD","STX","WDC","ALAB","SNDK","CRWV"],"type":"bar"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"margin":{"l":55,"r":25,"t":45,"b":35},"title":{"text":"NDX Extremes: Top 10 Leaders & Bottom 10 Laggards (1D %)"},"paper_bgcolor":"#111827","plot_bgcolor":"#111827","height":320},                        {"responsive": true}                    )                };            </script>        </div></div>
 </div>
 
 <div class="brief-box">
@@ -103,39 +103,39 @@
     <button onclick="copyBrief()">Copy Companion Text</button>
   </div>
   <pre id="briefText">======================================================================
-NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-16 14:50:07
+NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-16 14:55:07
 ======================================================================
 
 *** ACTIVE REGIME FLIP ALERTS ***
-   [!] INTRADAY REGIME FLIP: BROAD TREND UP -> BROAD ROTATION UP
+   [!] INTRADAY REGIME FLIP: BROAD ROTATION UP -> BROAD TREND UP
 
 1. MULTI-DAY SWING REGIME: BEARISH DISTRIBUTION
-   - NDX > 20-Day SMA:  35.6%
-   - NDX > 50-Day SMA:  25.7%
-   - McClellan Osc:     -3.1  (> +60 Overbought Thrust | < -60 Oversold Washout)
+   - NDX > 20-Day SMA:  37.6%
+   - NDX > 50-Day SMA:  26.7%
+   - McClellan Osc:     -2.7  (> +60 Overbought Thrust | < -60 Oversold Washout)
    - 5D QQQ vs QQQE:    +0.97%  (Positive = Cap-Weight Leading | Negative = Broad Rotation)
 
-2. INTRADAY NQ EXECUTION PULSE: BROAD ROTATION UP
-   - NQ Read:           Mega-caps lagging while broad NDX advances. Constructive under-the-hood accumulation.
-   - Net Adv / Dec:     +29 (65 Adv / 36 Dec) | 15m Velocity: -16
-   - Stocks > VWAP:     77.2%
-   - Top-10 vs Bot-91:  Top 10 Avg +1.15% vs Bot 91 Avg +2.27% (Spread: -1.12%)
-   - 1D QQQ vs QQQE:    QQQ +2.22% vs QQQE +1.79% (Spread: +0.43%)
-   - Outlier Filter:    Kurtosis 0.87 | Skew 1.13 (> 5.0 signals single-stock earnings distortion)
+2. INTRADAY NQ EXECUTION PULSE: BROAD TREND UP
+   - NQ Read:           Favor pullback longs above VWAP; avoid fading strength.
+   - Net Adv / Dec:     +42 (71 Adv / 29 Dec) | 15m Velocity: +5
+   - Stocks > VWAP:     84.2%
+   - Top-10 vs Bot-91:  Top 10 Avg +1.38% vs Bot 91 Avg +2.52% (Spread: -1.13%)
+   - 1D QQQ vs QQQE:    QQQ +2.44% vs QQQE +2.01% (Spread: +0.43%)
+   - Outlier Filter:    Kurtosis 0.8 | Skew 1.11 (> 5.0 signals single-stock earnings distortion)
 
 3. TOP 5 NDX LEADERS (1D %)
-   - CRWV  (Bottom 91): +14.74% | 5D:  +0.70% | $Vol: $2.62B
-   - SNDK  (Bottom 91): +11.71% | 5D:  -1.58% | $Vol: $8.30B
-   - ALAB  (Bottom 91): +11.69% | 5D:  +9.19% | $Vol: $0.64B
-   - STX   (Bottom 91): +10.99% | 5D:  +5.37% | $Vol: $1.83B
-   - WDC   (Bottom 91): +10.63% | 5D:  +9.99% | $Vol: $3.10B
+   - CRWV  (Bottom 91): +15.01% | 5D:  +0.79% | $Vol: $2.69B
+   - SNDK  (Bottom 91): +11.98% | 5D:  -1.57% | $Vol: $8.45B
+   - ALAB  (Bottom 91): +11.73% | 5D:  +9.22% | $Vol: $0.68B
+   - WDC   (Bottom 91): +11.10% | 5D: +10.47% | $Vol: $3.17B
+   - STX   (Bottom 91): +11.01% | 5D:  +5.26% | $Vol: $1.87B
 
 4. BOTTOM 5 NDX LAGGARDS (1D %)
-   - RKLB  (Bottom 91):  -5.56% | 5D:  -7.14% | $Vol: $1.90B
-   - MSTR  (Bottom 91):  -5.50% | 5D: -23.54% | $Vol: $2.04B
-   - TTWO  (Bottom 91):  -3.14% | 5D: -16.32% | $Vol: $0.61B
-   - SBUX  (Bottom 91):  -2.13% | 5D:  -6.83% | $Vol: $0.49B
-   - MDLZ  (Bottom 91):  -1.21% | 5D:  -5.95% | $Vol: $0.36B
+   - MSTR  (Bottom 91):  -5.58% | 5D: -23.57% | $Vol: $2.07B
+   - RKLB  (Bottom 91):  -4.96% | 5D:  -6.78% | $Vol: $1.94B
+   - TTWO  (Bottom 91):  -2.86% | 5D: -16.10% | $Vol: $0.63B
+   - SBUX  (Bottom 91):  -1.98% | 5D:  -6.73% | $Vol: $0.51B
+   - MDLZ  (Bottom 91):  -1.15% | 5D:  -5.88% | $Vol: $0.38B
 ======================================================================</pre>
 </div>
 
@@ -167,93 +167,321 @@ NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-16 14:50
         <tr data-bucket="Bottom 91">
             <td><strong>CRWV</strong></td>
             <td>Bot 91</td>
-            <td>$47.32</td>
-            <td class="pos">+14.74%</td>
-            <td class="pos">+0.70%</td>
+            <td>$47.43</td>
+            <td class="pos">+15.01%</td>
+            <td class="pos">+0.79%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$2.62B</td>
+            <td>$2.69B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>SNDK</strong></td>
             <td>Bot 91</td>
-            <td>$91.88</td>
-            <td class="pos">+11.71%</td>
-            <td class="neg">-1.58%</td>
+            <td>$92.10</td>
+            <td class="pos">+11.98%</td>
+            <td class="neg">-1.57%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$8.30B</td>
+            <td>$8.45B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>ALAB</strong></td>
             <td>Bot 91</td>
-            <td>$209.75</td>
-            <td class="pos">+11.69%</td>
-            <td class="pos">+9.19%</td>
+            <td>$209.82</td>
+            <td class="pos">+11.73%</td>
+            <td class="pos">+9.22%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$0.64B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>STX</strong></td>
-            <td>Bot 91</td>
-            <td>$566.81</td>
-            <td class="pos">+10.99%</td>
-            <td class="pos">+5.37%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.83B</td>
+            <td>$0.68B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>WDC</strong></td>
             <td>Bot 91</td>
-            <td>$346.45</td>
-            <td class="pos">+10.63%</td>
-            <td class="pos">+9.99%</td>
+            <td>$347.92</td>
+            <td class="pos">+11.10%</td>
+            <td class="pos">+10.47%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-green">YES</span></td>
-            <td>$3.10B</td>
+            <td>$3.17B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>STX</strong></td>
+            <td>Bot 91</td>
+            <td>$566.90</td>
+            <td class="pos">+11.01%</td>
+            <td class="pos">+5.26%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.87B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>AMD</strong></td>
             <td>Bot 91</td>
-            <td>$459.09</td>
-            <td class="pos">+10.41%</td>
-            <td class="pos">+4.78%</td>
+            <td>$458.72</td>
+            <td class="pos">+10.32%</td>
+            <td class="pos">+4.54%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$17.08B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>TER</strong></td>
-            <td>Bot 91</td>
-            <td>$239.27</td>
-            <td class="pos">+9.80%</td>
-            <td class="pos">+4.64%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.51B</td>
+            <td>$17.45B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>ARM</strong></td>
             <td>Bot 91</td>
-            <td>$171.52</td>
-            <td class="pos">+9.64%</td>
-            <td class="pos">+6.48%</td>
+            <td>$172.39</td>
+            <td class="pos">+10.20%</td>
+            <td class="pos">+6.80%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.00B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>TER</strong></td>
+            <td>Bot 91</td>
+            <td>$239.88</td>
+            <td class="pos">+10.08%</td>
+            <td class="pos">+4.67%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.54B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>NBIS</strong></td>
+            <td>Bot 91</td>
+            <td>$93.73</td>
+            <td class="pos">+9.54%</td>
+            <td class="neg">-6.65%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.95B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>MPWR</strong></td>
+            <td>Bot 91</td>
+            <td>$1396.16</td>
+            <td class="pos">+9.05%</td>
+            <td class="pos">+2.82%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$0.86B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>MU</strong></td>
+            <td>Bot 91</td>
+            <td>$810.00</td>
+            <td class="pos">+8.98%</td>
+            <td class="pos">+9.37%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$59.91B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>LRCX</strong></td>
+            <td>Bot 91</td>
+            <td>$186.46</td>
+            <td class="pos">+8.87%</td>
+            <td class="neg">-2.71%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.59B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>QCOM</strong></td>
+            <td>Bot 91</td>
+            <td>$158.53</td>
+            <td class="pos">+8.60%</td>
+            <td class="neg">-1.80%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.34B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>LITE</strong></td>
+            <td>Bot 91</td>
+            <td>$634.59</td>
+            <td class="pos">+8.43%</td>
+            <td class="pos">+8.67%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.66B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>MRVL</strong></td>
+            <td>Bot 91</td>
+            <td>$160.54</td>
+            <td class="pos">+7.63%</td>
+            <td class="pos">+4.34%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$3.40B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>KLAC</strong></td>
+            <td>Bot 91</td>
+            <td>$142.40</td>
+            <td class="pos">+7.30%</td>
+            <td class="neg">-1.03%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.81B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>TXN</strong></td>
+            <td>Bot 91</td>
+            <td>$275.60</td>
+            <td class="pos">+6.39%</td>
+            <td class="neg">-3.37%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.13B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>AMAT</strong></td>
+            <td>Bot 91</td>
+            <td>$307.73</td>
+            <td class="pos">+6.06%</td>
+            <td class="neg">-5.79%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.56B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>ADI</strong></td>
+            <td>Bot 91</td>
+            <td>$341.83</td>
+            <td class="pos">+5.77%</td>
+            <td class="neg">-1.23%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.35B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>NXPI</strong></td>
+            <td>Bot 91</td>
+            <td>$255.35</td>
+            <td class="pos">+5.66%</td>
+            <td class="neg">-2.77%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$0.57B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>ASML</strong></td>
+            <td>Bot 91</td>
+            <td>$1337.51</td>
+            <td class="pos">+5.15%</td>
+            <td class="pos">+1.97%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.67B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>MCHP</strong></td>
+            <td>Bot 91</td>
+            <td>$59.67</td>
+            <td class="pos">+5.14%</td>
+            <td class="neg">-1.94%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.53B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>INTC</strong></td>
+            <td>Bot 91</td>
+            <td>$53.78</td>
+            <td class="pos">+4.78%</td>
+            <td class="neg">-6.52%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$4.05B</td>
+        </tr>
+        
+        <tr data-bucket="Top 10">
+            <td><strong>NVDA</strong></td>
+            <td><span class="badge b-gold">TOP 10</span></td>
+            <td>$124.26</td>
+            <td class="pos">+4.23%</td>
+            <td class="neg">-6.58%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$120.62B</td>
+        </tr>
+        
+        <tr data-bucket="Top 10">
+            <td><strong>AVGO</strong></td>
+            <td><span class="badge b-gold">TOP 10</span></td>
+            <td>$364.56</td>
+            <td class="pos">+4.18%</td>
+            <td class="pos">+15.13%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$11.00B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>PANW</strong></td>
+            <td>Bot 91</td>
+            <td>$457.45</td>
+            <td class="pos">+4.05%</td>
+            <td class="pos">+0.36%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$2.42B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>CEG</strong></td>
+            <td>Bot 91</td>
+            <td>$252.07</td>
+            <td class="pos">+4.04%</td>
+            <td class="pos">+4.03%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-gray">NO</span></td>
@@ -261,539 +489,359 @@ NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-16 14:50
         </tr>
         
         <tr data-bucket="Bottom 91">
-            <td><strong>LRCX</strong></td>
-            <td>Bot 91</td>
-            <td>$186.96</td>
-            <td class="pos">+9.16%</td>
-            <td class="neg">-2.44%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.53B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>MPWR</strong></td>
-            <td>Bot 91</td>
-            <td>$1396.06</td>
-            <td class="pos">+9.04%</td>
-            <td class="pos">+2.80%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$0.80B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>NBIS</strong></td>
-            <td>Bot 91</td>
-            <td>$92.88</td>
-            <td class="pos">+8.54%</td>
-            <td class="neg">-7.37%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.91B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>MU</strong></td>
-            <td>Bot 91</td>
-            <td>$806.01</td>
-            <td class="pos">+8.44%</td>
-            <td class="pos">+9.14%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$59.26B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>LITE</strong></td>
-            <td>Bot 91</td>
-            <td>$633.10</td>
-            <td class="pos">+8.17%</td>
-            <td class="pos">+8.48%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.62B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>QCOM</strong></td>
-            <td>Bot 91</td>
-            <td>$157.14</td>
-            <td class="pos">+7.64%</td>
-            <td class="neg">-2.41%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.24B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>MRVL</strong></td>
-            <td>Bot 91</td>
-            <td>$160.10</td>
-            <td class="pos">+7.33%</td>
-            <td class="pos">+4.19%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$3.29B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>KLAC</strong></td>
-            <td>Bot 91</td>
-            <td>$142.16</td>
-            <td class="pos">+7.12%</td>
-            <td class="neg">-0.91%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.77B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>INTC</strong></td>
-            <td>Bot 91</td>
-            <td>$54.33</td>
-            <td class="pos">+5.86%</td>
-            <td class="neg">-5.60%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$3.79B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>AMAT</strong></td>
-            <td>Bot 91</td>
-            <td>$307.03</td>
-            <td class="pos">+5.82%</td>
-            <td class="neg">-5.68%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.50B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>TXN</strong></td>
-            <td>Bot 91</td>
-            <td>$273.54</td>
-            <td class="pos">+5.60%</td>
-            <td class="neg">-3.79%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.05B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>MCHP</strong></td>
-            <td>Bot 91</td>
-            <td>$59.70</td>
-            <td class="pos">+5.18%</td>
-            <td class="neg">-2.03%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.48B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>NXPI</strong></td>
-            <td>Bot 91</td>
-            <td>$254.12</td>
-            <td class="pos">+5.16%</td>
-            <td class="neg">-3.02%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$0.52B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>ASML</strong></td>
-            <td>Bot 91</td>
-            <td>$1336.75</td>
-            <td class="pos">+5.09%</td>
-            <td class="pos">+2.05%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.60B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>ADI</strong></td>
-            <td>Bot 91</td>
-            <td>$339.61</td>
-            <td class="pos">+5.08%</td>
-            <td class="neg">-1.60%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.28B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>CEG</strong></td>
-            <td>Bot 91</td>
-            <td>$252.18</td>
-            <td class="pos">+4.09%</td>
-            <td class="pos">+4.09%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.95B</td>
-        </tr>
-        
-        <tr data-bucket="Top 10">
-            <td><strong>AVGO</strong></td>
-            <td><span class="badge b-gold">TOP 10</span></td>
-            <td>$363.14</td>
-            <td class="pos">+3.77%</td>
-            <td class="pos">+14.71%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$10.33B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
             <td><strong>APP</strong></td>
             <td>Bot 91</td>
-            <td>$448.48</td>
-            <td class="pos">+3.69%</td>
-            <td class="pos">+2.52%</td>
+            <td>$449.20</td>
+            <td class="pos">+3.85%</td>
+            <td class="pos">+2.75%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-green">YES</span></td>
-            <td>$1.83B</td>
-        </tr>
-        
-        <tr data-bucket="Top 10">
-            <td><strong>NVDA</strong></td>
-            <td><span class="badge b-gold">TOP 10</span></td>
-            <td>$123.57</td>
-            <td class="pos">+3.65%</td>
-            <td class="neg">-7.07%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$119.78B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>PANW</strong></td>
-            <td>Bot 91</td>
-            <td>$454.21</td>
-            <td class="pos">+3.31%</td>
-            <td class="neg">-0.36%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$2.36B</td>
+            <td>$1.90B</td>
         </tr>
         
         <tr data-bucket="Top 10">
             <td><strong>META</strong></td>
             <td><span class="badge b-gold">TOP 10</span></td>
-            <td>$679.39</td>
-            <td class="pos">+3.29%</td>
-            <td class="pos">+4.32%</td>
+            <td>$680.03</td>
+            <td class="pos">+3.39%</td>
+            <td class="pos">+4.51%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-green">YES</span></td>
-            <td>$8.43B</td>
+            <td>$8.63B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>PLTR</strong></td>
             <td>Bot 91</td>
-            <td>$182.96</td>
-            <td class="pos">+2.81%</td>
-            <td class="neg">-2.95%</td>
+            <td>$183.62</td>
+            <td class="pos">+3.18%</td>
+            <td class="neg">-2.57%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-green">YES</span></td>
-            <td>$2.21B</td>
+            <td>$2.26B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>ROST</strong></td>
             <td>Bot 91</td>
-            <td>$197.91</td>
-            <td class="pos">+2.81%</td>
-            <td class="pos">+1.59%</td>
+            <td>$198.05</td>
+            <td class="pos">+2.88%</td>
+            <td class="pos">+1.53%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-gray">NO</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$0.54B</td>
+            <td>$0.56B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>HONA</strong></td>
             <td>Bot 91</td>
-            <td>$166.45</td>
-            <td class="pos">+2.04%</td>
-            <td class="neg">-2.99%</td>
+            <td>$167.17</td>
+            <td class="pos">+2.48%</td>
+            <td class="neg">-2.54%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-green">YES</span></td>
-            <td>$0.34B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>CDNS</strong></td>
-            <td>Bot 91</td>
-            <td>$307.74</td>
-            <td class="pos">+1.81%</td>
-            <td class="neg">-1.46%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.47B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>GEHC</strong></td>
-            <td>Bot 91</td>
-            <td>$77.18</td>
-            <td class="pos">+1.66%</td>
-            <td class="neg">-4.17%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.15B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>NFLX</strong></td>
-            <td>Bot 91</td>
-            <td>$59.54</td>
-            <td class="pos">+1.66%</td>
-            <td class="neg">-0.72%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$2.11B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>MELI</strong></td>
-            <td>Bot 91</td>
-            <td>$1417.20</td>
-            <td class="pos">+1.59%</td>
-            <td class="neg">-2.93%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.76B</td>
+            <td>$0.36B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>BKR</strong></td>
             <td>Bot 91</td>
-            <td>$44.31</td>
-            <td class="pos">+1.58%</td>
-            <td class="neg">-9.02%</td>
+            <td>$44.52</td>
+            <td class="pos">+2.06%</td>
+            <td class="neg">-8.76%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-gray">NO</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$0.23B</td>
+            <td>$0.24B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
-            <td><strong>CSCO</strong></td>
+            <td><strong>GEHC</strong></td>
             <td>Bot 91</td>
-            <td>$120.15</td>
-            <td class="pos">+1.44%</td>
-            <td class="neg">-0.42%</td>
+            <td>$77.47</td>
+            <td class="pos">+2.05%</td>
+            <td class="neg">-3.84%</td>
             <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.16B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>CDNS</strong></td>
+            <td>Bot 91</td>
+            <td>$308.39</td>
+            <td class="pos">+2.03%</td>
+            <td class="neg">-1.12%</td>
+            <td><span class="badge b-red">BELOW</span></td>
             <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$2.22B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>CRWD</strong></td>
-            <td>Bot 91</td>
-            <td>$234.99</td>
-            <td class="pos">+1.40%</td>
-            <td class="neg">-4.55%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.57B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>ADBE</strong></td>
-            <td>Bot 91</td>
-            <td>$200.78</td>
-            <td class="pos">+1.34%</td>
-            <td class="neg">-3.53%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.76B</td>
+            <td>$0.51B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>ALNY</strong></td>
             <td>Bot 91</td>
-            <td>$168.59</td>
-            <td class="pos">+1.34%</td>
-            <td class="neg">-6.10%</td>
-            <td><span class="badge b-red">BELOW</span></td>
+            <td>$169.69</td>
+            <td class="pos">+2.01%</td>
+            <td class="neg">-5.49%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$0.30B</td>
+            <td>$0.32B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>MELI</strong></td>
+            <td>Bot 91</td>
+            <td>$1421.40</td>
+            <td class="pos">+1.89%</td>
+            <td class="neg">-2.78%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.78B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>CSCO</strong></td>
+            <td>Bot 91</td>
+            <td>$120.55</td>
+            <td class="pos">+1.78%</td>
+            <td class="neg">-0.04%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$2.31B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>FTNT</strong></td>
             <td>Bot 91</td>
-            <td>$173.89</td>
-            <td class="pos">+1.33%</td>
-            <td class="neg">-1.01%</td>
+            <td>$174.50</td>
+            <td class="pos">+1.69%</td>
+            <td class="neg">-0.81%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-green">YES</span></td>
-            <td>$0.73B</td>
+            <td>$0.75B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>ADBE</strong></td>
+            <td>Bot 91</td>
+            <td>$201.36</td>
+            <td class="pos">+1.64%</td>
+            <td class="neg">-3.21%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.78B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>CRWD</strong></td>
+            <td>Bot 91</td>
+            <td>$235.43</td>
+            <td class="pos">+1.59%</td>
+            <td class="neg">-4.50%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.62B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>ISRG</strong></td>
             <td>Bot 91</td>
-            <td>$406.80</td>
-            <td class="pos">+1.25%</td>
-            <td class="neg">-1.43%</td>
+            <td>$408.12</td>
+            <td class="pos">+1.58%</td>
+            <td class="neg">-1.12%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-gray">NO</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$0.53B</td>
-        </tr>
-        
-        <tr data-bucket="Top 10">
-            <td><strong>GOOGL</strong></td>
-            <td><span class="badge b-gold">TOP 10</span></td>
-            <td>$265.86</td>
-            <td class="pos">+1.25%</td>
-            <td class="neg">-5.95%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$5.89B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>REGN</strong></td>
-            <td>Bot 91</td>
-            <td>$1022.66</td>
-            <td class="pos">+1.21%</td>
-            <td class="neg">-2.78%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$0.37B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>ABNB</strong></td>
-            <td>Bot 91</td>
-            <td>$182.26</td>
-            <td class="pos">+1.19%</td>
-            <td class="neg">-3.94%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$0.63B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>ADP</strong></td>
-            <td>Bot 91</td>
-            <td>$304.30</td>
-            <td class="pos">+1.19%</td>
-            <td class="neg">-4.94%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$0.40B</td>
-        </tr>
-        
-        <tr data-bucket="Top 10">
-            <td><strong>GOOG</strong></td>
-            <td><span class="badge b-gold">TOP 10</span></td>
-            <td>$261.95</td>
-            <td class="pos">+1.17%</td>
-            <td class="neg">-6.01%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$3.39B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>SNPS</strong></td>
-            <td>Bot 91</td>
-            <td>$452.32</td>
-            <td class="pos">+1.14%</td>
-            <td class="neg">-1.10%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$0.84B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>IDXX</strong></td>
-            <td>Bot 91</td>
-            <td>$697.93</td>
-            <td class="pos">+1.07%</td>
-            <td class="neg">-2.99%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$0.17B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>PYPL</strong></td>
-            <td>Bot 91</td>
-            <td>$53.60</td>
-            <td class="pos">+1.04%</td>
-            <td class="neg">-5.67%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.39B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>MNST</strong></td>
-            <td>Bot 91</td>
-            <td>$43.85</td>
-            <td class="pos">+1.03%</td>
-            <td class="neg">-0.61%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.30B</td>
+            <td>$0.55B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>DXCM</strong></td>
             <td>Bot 91</td>
-            <td>$77.47</td>
-            <td class="pos">+0.92%</td>
-            <td class="neg">-0.54%</td>
+            <td>$77.94</td>
+            <td class="pos">+1.54%</td>
+            <td class="pos">+0.05%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.22B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>ADP</strong></td>
+            <td>Bot 91</td>
+            <td>$305.23</td>
+            <td class="pos">+1.50%</td>
+            <td class="neg">-4.54%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$0.42B</td>
+        </tr>
+        
+        <tr data-bucket="Top 10">
+            <td><strong>GOOGL</strong></td>
+            <td><span class="badge b-gold">TOP 10</span></td>
+            <td>$266.51</td>
+            <td class="pos">+1.50%</td>
+            <td class="neg">-5.69%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$6.03B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>NFLX</strong></td>
+            <td>Bot 91</td>
+            <td>$59.44</td>
+            <td class="pos">+1.48%</td>
+            <td class="neg">-0.81%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$2.20B</td>
+        </tr>
+        
+        <tr data-bucket="Top 10">
+            <td><strong>GOOG</strong></td>
+            <td><span class="badge b-gold">TOP 10</span></td>
+            <td>$262.48</td>
+            <td class="pos">+1.37%</td>
+            <td class="neg">-5.75%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$3.51B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>PYPL</strong></td>
+            <td>Bot 91</td>
+            <td>$53.77</td>
+            <td class="pos">+1.36%</td>
+            <td class="neg">-5.35%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.42B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>MNST</strong></td>
+            <td>Bot 91</td>
+            <td>$43.98</td>
+            <td class="pos">+1.34%</td>
+            <td class="neg">-0.35%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.31B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>ABNB</strong></td>
+            <td>Bot 91</td>
+            <td>$182.50</td>
+            <td class="pos">+1.32%</td>
+            <td class="neg">-3.73%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$0.65B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>SNPS</strong></td>
+            <td>Bot 91</td>
+            <td>$452.76</td>
+            <td class="pos">+1.24%</td>
+            <td class="neg">-1.00%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$0.86B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>IDXX</strong></td>
+            <td>Bot 91</td>
+            <td>$699.08</td>
+            <td class="pos">+1.23%</td>
+            <td class="neg">-2.83%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$0.18B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>MRNA</strong></td>
+            <td>Bot 91</td>
+            <td>$221.04</td>
+            <td class="pos">+1.10%</td>
+            <td class="neg">-11.76%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.85B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>REGN</strong></td>
+            <td>Bot 91</td>
+            <td>$1021.14</td>
+            <td class="pos">+1.06%</td>
+            <td class="neg">-2.93%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$0.39B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>FER</strong></td>
+            <td>Bot 91</td>
+            <td>$61.74</td>
+            <td class="pos">+0.97%</td>
+            <td class="neg">-0.10%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$0.13B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>AMGN</strong></td>
+            <td>Bot 91</td>
+            <td>$468.10</td>
+            <td class="pos">+0.87%</td>
+            <td class="neg">-2.85%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$0.89B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>PAYX</strong></td>
+            <td>Bot 91</td>
+            <td>$107.26</td>
+            <td class="pos">+0.83%</td>
+            <td class="neg">-7.10%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-gray">NO</span></td>
             <td><span class="badge b-gray">NO</span></td>
@@ -801,35 +849,323 @@ NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-16 14:50
         </tr>
         
         <tr data-bucket="Bottom 91">
-            <td><strong>FER</strong></td>
+            <td><strong>GILD</strong></td>
             <td>Bot 91</td>
-            <td>$61.54</td>
-            <td class="pos">+0.64%</td>
-            <td class="neg">-0.37%</td>
+            <td>$155.57</td>
+            <td class="pos">+0.74%</td>
+            <td class="neg">-8.86%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.76B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>CTAS</strong></td>
+            <td>Bot 91</td>
+            <td>$217.88</td>
+            <td class="pos">+0.62%</td>
+            <td class="neg">-2.74%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.24B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>AEP</strong></td>
+            <td>Bot 91</td>
+            <td>$121.53</td>
+            <td class="pos">+0.42%</td>
+            <td class="neg">-4.79%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.27B</td>
+        </tr>
+        
+        <tr data-bucket="Top 10">
+            <td><strong>MSFT</strong></td>
+            <td><span class="badge b-gold">TOP 10</span></td>
+            <td>$423.93</td>
+            <td class="pos">+0.39%</td>
+            <td class="neg">-7.39%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$9.71B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>CPRT</strong></td>
+            <td>Bot 91</td>
+            <td>$32.85</td>
+            <td class="pos">+0.35%</td>
+            <td class="pos">+7.44%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-green">YES</span></td>
             <td><span class="badge b-green">YES</span></td>
-            <td>$0.12B</td>
+            <td>$0.40B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
-            <td><strong>AMGN</strong></td>
+            <td><strong>CCEP</strong></td>
             <td>Bot 91</td>
-            <td>$466.91</td>
-            <td class="pos">+0.61%</td>
-            <td class="neg">-3.11%</td>
-            <td><span class="badge b-red">BELOW</span></td>
+            <td>$117.60</td>
+            <td class="pos">+0.26%</td>
+            <td class="neg">-3.51%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-gray">NO</span></td>
             <td><span class="badge b-green">YES</span></td>
-            <td>$0.85B</td>
+            <td>$0.13B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
-            <td><strong>PAYX</strong></td>
+            <td><strong>KDP</strong></td>
             <td>Bot 91</td>
-            <td>$106.97</td>
-            <td class="pos">+0.55%</td>
-            <td class="neg">-7.36%</td>
+            <td>$32.38</td>
+            <td class="pos">+0.25%</td>
+            <td class="neg">-5.30%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.19B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>ADSK</strong></td>
+            <td>Bot 91</td>
+            <td>$217.41</td>
+            <td class="pos">+0.24%</td>
+            <td class="neg">-8.60%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.23B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>COST</strong></td>
+            <td>Bot 91</td>
+            <td>$1013.80</td>
+            <td class="pos">+0.20%</td>
+            <td class="neg">-6.20%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.48B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>ORLY</strong></td>
+            <td>Bot 91</td>
+            <td>$85.96</td>
+            <td class="pos">+0.15%</td>
+            <td class="neg">-5.71%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.38B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>LIN</strong></td>
+            <td>Bot 91</td>
+            <td>$488.62</td>
+            <td class="pos">+0.15%</td>
+            <td class="neg">-6.08%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.75B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>SHOP</strong></td>
+            <td>Bot 91</td>
+            <td>$168.76</td>
+            <td class="pos">+0.14%</td>
+            <td class="pos">+9.41%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$1.90B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>FANG</strong></td>
+            <td>Bot 91</td>
+            <td>$162.96</td>
+            <td class="pos">+0.07%</td>
+            <td class="neg">-10.62%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.19B</td>
+        </tr>
+        
+        <tr data-bucket="Top 10">
+            <td><strong>TSLA</strong></td>
+            <td><span class="badge b-gold">TOP 10</span></td>
+            <td>$366.21</td>
+            <td class="pos">+0.01%</td>
+            <td class="pos">+4.88%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$42.23B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>FAST</strong></td>
+            <td>Bot 91</td>
+            <td>$51.32</td>
+            <td class="pos">+0.00%</td>
+            <td class="neg">-4.00%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.15B</td>
+        </tr>
+        
+        <tr data-bucket="Top 10">
+            <td><strong>AMZN</strong></td>
+            <td><span class="badge b-gold">TOP 10</span></td>
+            <td>$250.74</td>
+            <td class="neg">-0.05%</td>
+            <td class="neg">-2.64%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$7.37B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>EXC</strong></td>
+            <td>Bot 91</td>
+            <td>$42.74</td>
+            <td class="neg">-0.13%</td>
+            <td class="neg">-5.35%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.20B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>AXON</strong></td>
+            <td>Bot 91</td>
+            <td>$391.36</td>
+            <td class="neg">-0.15%</td>
+            <td class="neg">-4.52%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$0.23B</td>
+        </tr>
+        
+        <tr data-bucket="Top 10">
+            <td><strong>AAPL</strong></td>
+            <td><span class="badge b-gold">TOP 10</span></td>
+            <td>$327.12</td>
+            <td class="neg">-0.17%</td>
+            <td class="neg">-7.11%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$12.78B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>DDOG</strong></td>
+            <td>Bot 91</td>
+            <td>$186.71</td>
+            <td class="neg">-0.17%</td>
+            <td class="pos">+0.86%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.60B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>BKNG</strong></td>
+            <td>Bot 91</td>
+            <td>$146.25</td>
+            <td class="neg">-0.18%</td>
+            <td class="neg">-5.65%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.66B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>ROP</strong></td>
+            <td>Bot 91</td>
+            <td>$445.49</td>
+            <td class="neg">-0.25%</td>
+            <td class="neg">-7.91%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.23B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>VRTX</strong></td>
+            <td>Bot 91</td>
+            <td>$518.19</td>
+            <td class="neg">-0.32%</td>
+            <td class="neg">-4.26%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.40B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>CSX</strong></td>
+            <td>Bot 91</td>
+            <td>$46.85</td>
+            <td class="neg">-0.33%</td>
+            <td class="neg">-5.79%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.35B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>PCAR</strong></td>
+            <td>Bot 91</td>
+            <td>$103.19</td>
+            <td class="neg">-0.34%</td>
+            <td class="neg">-6.96%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.18B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>ODFL</strong></td>
+            <td>Bot 91</td>
+            <td>$162.63</td>
+            <td class="neg">-0.43%</td>
+            <td class="neg">-8.22%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.30B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>WDAY</strong></td>
+            <td>Bot 91</td>
+            <td>$160.41</td>
+            <td class="neg">-0.50%</td>
+            <td class="neg">-6.87%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-gray">NO</span></td>
             <td><span class="badge b-gray">NO</span></td>
@@ -837,275 +1173,155 @@ NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-16 14:50
         </tr>
         
         <tr data-bucket="Bottom 91">
-            <td><strong>AEP</strong></td>
+            <td><strong>MAR</strong></td>
             <td>Bot 91</td>
-            <td>$121.67</td>
-            <td class="pos">+0.54%</td>
-            <td class="neg">-4.70%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.26B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>GILD</strong></td>
-            <td>Bot 91</td>
-            <td>$154.90</td>
-            <td class="pos">+0.30%</td>
-            <td class="neg">-9.29%</td>
+            <td>$395.96</td>
+            <td class="neg">-0.52%</td>
+            <td class="neg">-7.18%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-gray">NO</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$0.72B</td>
-        </tr>
-        
-        <tr data-bucket="Top 10">
-            <td><strong>MSFT</strong></td>
-            <td><span class="badge b-gold">TOP 10</span></td>
-            <td>$423.44</td>
-            <td class="pos">+0.27%</td>
-            <td class="neg">-7.54%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$9.48B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>MRNA</strong></td>
-            <td>Bot 91</td>
-            <td>$219.07</td>
-            <td class="pos">+0.20%</td>
-            <td class="neg">-12.48%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.83B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>COST</strong></td>
-            <td>Bot 91</td>
-            <td>$1013.20</td>
-            <td class="pos">+0.14%</td>
-            <td class="neg">-6.34%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.42B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>CCEP</strong></td>
-            <td>Bot 91</td>
-            <td>$117.40</td>
-            <td class="pos">+0.09%</td>
-            <td class="neg">-3.59%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$0.12B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>FANG</strong></td>
-            <td>Bot 91</td>
-            <td>$162.97</td>
-            <td class="pos">+0.07%</td>
-            <td class="neg">-10.56%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.18B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>ORLY</strong></td>
-            <td>Bot 91</td>
-            <td>$85.87</td>
-            <td class="pos">+0.05%</td>
-            <td class="neg">-5.82%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.37B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>CTAS</strong></td>
-            <td>Bot 91</td>
-            <td>$216.54</td>
-            <td class="pos">+0.00%</td>
-            <td class="neg">-3.23%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.23B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>KDP</strong></td>
-            <td>Bot 91</td>
-            <td>$32.28</td>
-            <td class="neg">-0.05%</td>
-            <td class="neg">-5.59%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.19B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>LIN</strong></td>
-            <td>Bot 91</td>
-            <td>$487.65</td>
-            <td class="neg">-0.05%</td>
-            <td class="neg">-6.16%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.73B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>CPRT</strong></td>
-            <td>Bot 91</td>
-            <td>$32.69</td>
-            <td class="neg">-0.11%</td>
-            <td class="pos">+7.00%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$0.39B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>EXC</strong></td>
-            <td>Bot 91</td>
-            <td>$42.72</td>
-            <td class="neg">-0.20%</td>
-            <td class="neg">-5.45%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.18B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>BKNG</strong></td>
-            <td>Bot 91</td>
-            <td>$146.19</td>
-            <td class="neg">-0.22%</td>
-            <td class="neg">-5.72%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.63B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>AXON</strong></td>
-            <td>Bot 91</td>
-            <td>$391.05</td>
-            <td class="neg">-0.23%</td>
-            <td class="neg">-4.52%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$0.22B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>ROP</strong></td>
-            <td>Bot 91</td>
-            <td>$445.57</td>
-            <td class="neg">-0.23%</td>
-            <td class="neg">-7.89%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.21B</td>
-        </tr>
-        
-        <tr data-bucket="Top 10">
-            <td><strong>TSLA</strong></td>
-            <td><span class="badge b-gold">TOP 10</span></td>
-            <td>$365.21</td>
-            <td class="neg">-0.26%</td>
-            <td class="pos">+4.57%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$42.04B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>SHOP</strong></td>
-            <td>Bot 91</td>
-            <td>$168.06</td>
-            <td class="neg">-0.27%</td>
-            <td class="pos">+9.27%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$1.65B</td>
-        </tr>
-        
-        <tr data-bucket="Top 10">
-            <td><strong>AMZN</strong></td>
-            <td><span class="badge b-gold">TOP 10</span></td>
-            <td>$250.12</td>
-            <td class="neg">-0.30%</td>
-            <td class="neg">-2.87%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$7.16B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>FAST</strong></td>
-            <td>Bot 91</td>
-            <td>$51.16</td>
-            <td class="neg">-0.31%</td>
-            <td class="neg">-4.23%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.14B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>ADSK</strong></td>
-            <td>Bot 91</td>
-            <td>$216.18</td>
-            <td class="neg">-0.33%</td>
-            <td class="neg">-8.92%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.21B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>DDOG</strong></td>
-            <td>Bot 91</td>
-            <td>$186.18</td>
-            <td class="neg">-0.46%</td>
-            <td class="pos">+0.78%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.58B</td>
+            <td>$0.49B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>XEL</strong></td>
             <td>Bot 91</td>
-            <td>$76.76</td>
-            <td class="neg">-0.48%</td>
-            <td class="neg">-3.23%</td>
+            <td>$76.72</td>
+            <td class="neg">-0.53%</td>
+            <td class="neg">-3.27%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.41B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>HON</strong></td>
+            <td>Bot 91</td>
+            <td>$216.06</td>
+            <td class="neg">-0.56%</td>
+            <td class="neg">-8.38%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.36B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>WMT</strong></td>
+            <td>Bot 91</td>
+            <td>$119.53</td>
+            <td class="neg">-0.69%</td>
+            <td class="neg">-5.05%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$2.46B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>CMCSA</strong></td>
+            <td>Bot 91</td>
+            <td>$25.61</td>
+            <td class="neg">-0.70%</td>
+            <td class="neg">-5.76%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$1.04B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>INTU</strong></td>
+            <td>Bot 91</td>
+            <td>$270.89</td>
+            <td class="neg">-0.77%</td>
+            <td class="neg">-4.77%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.90B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>PEP</strong></td>
+            <td>Bot 91</td>
+            <td>$136.17</td>
+            <td class="neg">-0.87%</td>
+            <td class="neg">-0.18%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$1.62B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>DASH</strong></td>
+            <td>Bot 91</td>
+            <td>$166.39</td>
+            <td class="neg">-0.89%</td>
+            <td class="neg">-3.59%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.68B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>TRI</strong></td>
+            <td>Bot 91</td>
+            <td>$98.75</td>
+            <td class="neg">-0.99%</td>
+            <td class="neg">-11.55%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.15B</td>
+        </tr>
+        
+        <tr data-bucket="Top 10">
+            <td><strong>SPCX</strong></td>
+            <td><span class="badge b-gold">TOP 10</span></td>
+            <td>$147.76</td>
+            <td class="neg">-1.00%</td>
+            <td class="pos">+7.07%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$31.08B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>PDD</strong></td>
+            <td>Bot 91</td>
+            <td>$86.57</td>
+            <td class="neg">-1.00%</td>
+            <td class="neg">-2.86%</td>
+            <td><span class="badge b-red">BELOW</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td>$0.30B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>TMUS</strong></td>
+            <td>Bot 91</td>
+            <td>$154.20</td>
+            <td class="neg">-1.07%</td>
+            <td class="neg">-5.49%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$0.44B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>MDLZ</strong></td>
+            <td>Bot 91</td>
+            <td>$62.59</td>
+            <td class="neg">-1.15%</td>
+            <td class="neg">-5.88%</td>
             <td><span class="badge b-red">BELOW</span></td>
             <td><span class="badge b-gray">NO</span></td>
             <td><span class="badge b-gray">NO</span></td>
@@ -1113,267 +1329,51 @@ NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-16 14:50
         </tr>
         
         <tr data-bucket="Bottom 91">
-            <td><strong>INTU</strong></td>
-            <td>Bot 91</td>
-            <td>$271.55</td>
-            <td class="neg">-0.53%</td>
-            <td class="neg">-4.49%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.87B</td>
-        </tr>
-        
-        <tr data-bucket="Top 10">
-            <td><strong>AAPL</strong></td>
-            <td><span class="badge b-gold">TOP 10</span></td>
-            <td>$325.86</td>
-            <td class="neg">-0.56%</td>
-            <td class="neg">-7.51%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$12.42B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>HON</strong></td>
-            <td>Bot 91</td>
-            <td>$215.93</td>
-            <td class="neg">-0.62%</td>
-            <td class="neg">-8.41%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.34B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>WMT</strong></td>
-            <td>Bot 91</td>
-            <td>$119.55</td>
-            <td class="neg">-0.67%</td>
-            <td class="neg">-5.09%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$2.39B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>PCAR</strong></td>
-            <td>Bot 91</td>
-            <td>$102.84</td>
-            <td class="neg">-0.68%</td>
-            <td class="neg">-7.24%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.17B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>VRTX</strong></td>
-            <td>Bot 91</td>
-            <td>$516.20</td>
-            <td class="neg">-0.70%</td>
-            <td class="neg">-4.61%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.39B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>CSX</strong></td>
-            <td>Bot 91</td>
-            <td>$46.67</td>
-            <td class="neg">-0.72%</td>
-            <td class="neg">-6.10%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.34B</td>
-        </tr>
-        
-        <tr data-bucket="Top 10">
-            <td><strong>SPCX</strong></td>
-            <td><span class="badge b-gold">TOP 10</span></td>
-            <td>$148.10</td>
-            <td class="neg">-0.77%</td>
-            <td class="pos">+7.25%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$30.68B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>WDAY</strong></td>
-            <td>Bot 91</td>
-            <td>$159.86</td>
-            <td class="neg">-0.84%</td>
-            <td class="neg">-7.22%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.19B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>MAR</strong></td>
-            <td>Bot 91</td>
-            <td>$394.61</td>
-            <td class="neg">-0.85%</td>
-            <td class="neg">-7.44%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.47B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>CMCSA</strong></td>
-            <td>Bot 91</td>
-            <td>$25.57</td>
-            <td class="neg">-0.87%</td>
-            <td class="neg">-5.94%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$1.01B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>ODFL</strong></td>
-            <td>Bot 91</td>
-            <td>$161.79</td>
-            <td class="neg">-0.94%</td>
-            <td class="neg">-8.62%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.28B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>PEP</strong></td>
-            <td>Bot 91</td>
-            <td>$136.03</td>
-            <td class="neg">-0.97%</td>
-            <td class="neg">-0.34%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$1.58B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>TMUS</strong></td>
-            <td>Bot 91</td>
-            <td>$154.34</td>
-            <td class="neg">-0.98%</td>
-            <td class="neg">-5.50%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.41B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>DASH</strong></td>
-            <td>Bot 91</td>
-            <td>$166.15</td>
-            <td class="neg">-1.03%</td>
-            <td class="neg">-3.71%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.65B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>TRI</strong></td>
-            <td>Bot 91</td>
-            <td>$98.66</td>
-            <td class="neg">-1.08%</td>
-            <td class="neg">-11.61%</td>
-            <td><span class="badge b-green">ABOVE</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.14B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>PDD</strong></td>
-            <td>Bot 91</td>
-            <td>$86.49</td>
-            <td class="neg">-1.10%</td>
-            <td class="neg">-2.97%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-green">YES</span></td>
-            <td>$0.28B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>MDLZ</strong></td>
-            <td>Bot 91</td>
-            <td>$62.56</td>
-            <td class="neg">-1.21%</td>
-            <td class="neg">-5.95%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.36B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
             <td><strong>SBUX</strong></td>
             <td>Bot 91</td>
-            <td>$100.71</td>
-            <td class="neg">-2.13%</td>
-            <td class="neg">-6.83%</td>
+            <td>$100.86</td>
+            <td class="neg">-1.98%</td>
+            <td class="neg">-6.73%</td>
             <td><span class="badge b-red">BELOW</span></td>
             <td><span class="badge b-gray">NO</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$0.49B</td>
+            <td>$0.51B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>TTWO</strong></td>
             <td>Bot 91</td>
-            <td>$201.15</td>
-            <td class="neg">-3.14%</td>
-            <td class="neg">-16.32%</td>
-            <td><span class="badge b-red">BELOW</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td><span class="badge b-gray">NO</span></td>
-            <td>$0.61B</td>
-        </tr>
-        
-        <tr data-bucket="Bottom 91">
-            <td><strong>MSTR</strong></td>
-            <td>Bot 91</td>
-            <td>$53.64</td>
-            <td class="neg">-5.50%</td>
-            <td class="neg">-23.54%</td>
+            <td>$201.73</td>
+            <td class="neg">-2.86%</td>
+            <td class="neg">-16.10%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-gray">NO</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$2.04B</td>
+            <td>$0.63B</td>
         </tr>
         
         <tr data-bucket="Bottom 91">
             <td><strong>RKLB</strong></td>
             <td>Bot 91</td>
-            <td>$53.85</td>
-            <td class="neg">-5.56%</td>
-            <td class="neg">-7.14%</td>
+            <td>$54.19</td>
+            <td class="neg">-4.96%</td>
+            <td class="neg">-6.78%</td>
+            <td><span class="badge b-green">ABOVE</span></td>
+            <td><span class="badge b-green">YES</span></td>
+            <td><span class="badge b-gray">NO</span></td>
+            <td>$1.94B</td>
+        </tr>
+        
+        <tr data-bucket="Bottom 91">
+            <td><strong>MSTR</strong></td>
+            <td>Bot 91</td>
+            <td>$53.59</td>
+            <td class="neg">-5.58%</td>
+            <td class="neg">-23.57%</td>
             <td><span class="badge b-green">ABOVE</span></td>
             <td><span class="badge b-gray">NO</span></td>
             <td><span class="badge b-gray">NO</span></td>
-            <td>$1.90B</td>
+            <td>$2.07B</td>
         </tr>
         
   </tbody>
