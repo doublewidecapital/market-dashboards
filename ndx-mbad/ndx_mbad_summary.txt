@@ -1,9 +1,6 @@
 ======================================================================
-NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-16 15:05:07
+NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-16 15:10:07
 ======================================================================
-
-*** ACTIVE REGIME FLIP ALERTS ***
-   [!] INTRADAY REGIME FLIP: BROAD TREND UP -> BROAD ROTATION UP
 
 1. MULTI-DAY SWING REGIME: BEARISH DISTRIBUTION
    - NDX > 20-Day SMA:  34.7%
