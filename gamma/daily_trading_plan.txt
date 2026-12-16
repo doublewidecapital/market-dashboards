@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-16 13:25 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-16 13:30 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 6,983.79 | VIX 23.41 (-1.99, IV Pctl: 85th) | RV21: 27.2%
+- Spot / VIX / RV21: 6,982.49 | VIX 23.46 (-1.94, IV Pctl: 85th) | RV21: 27.2%
 - Base Case Regime: Negative Gamma + Call Chase: Squeeze / Upside Air Pocket
-- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-1.9B vs. Multi: $-123.7B)
+- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-1.84B vs. Multi: $-128.01B)
 - Vanna & Charm: BREACHED: Put Wall Vacuum Active | Charm: Balanced Pin (Mid-Range)
-- Net Dealer GEX: $-123.7B (81% Negative Gamma)
+- Net Dealer GEX: $-128.01B (81% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 6975 (280.0M), 6995 (62.2M)
-- Gamma Flip Level: 6,983.79
-- Primary Support (Put Walls): 6990 (979.6M), 6975 (534.4M)
+- Primary Resistance (Call Walls): 6975 (345.3M), 6995 (38.9M)
+- Gamma Flip Level: 6,982.49
+- Primary Support (Put Walls): 6990 (789.5M), 6975 (662.9M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
-- Primary 0DTE Structure [2026-12-16 (0DTE)]: Bearish Put Debit Spread (15-pt Width) [PASS]
-  * Strikes: 6975/6990 | Mid Price: $6.60 Debit | Net Delta: -0.73Δ
-  * Max Profit: $840 | Max Risk: $660 | Breakeven: 6,983.40
+- Primary 0DTE Structure [2026-12-16 (0DTE)]: Bearish Put Debit Spread (15-pt Width) [FILTERED OUT (Below Min Credit / R:R)]
+  * Strikes: 6975/6990 | Mid Price: $7.25 Debit | Net Delta: -0.75Δ
+  * Max Profit: $775 | Max Risk: $725 | Breakeven: 6,982.75
   * Rationale: Dealers sell futures below breached 6990 Put Wall. | Invalidation: Reclaim and 15m hold above 6990.
-- Base Case Invalidation: Rejection back below 7,053.63 or call flow reversal.
+- Base Case Invalidation: Rejection back below 7,052.32 or call flow reversal.
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
