@@ -1,12 +1,12 @@
 ======================================================================
-NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-16 15:15:07
+NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-17 08:30:17
 ======================================================================
 
 1. MULTI-DAY SWING REGIME: BEARISH DISTRIBUTION
-   - NDX > 20-Day SMA:  34.7%
-   - NDX > 50-Day SMA:  25.7%
-   - McClellan Osc:     -3.1  (> +60 Overbought Thrust | < -60 Oversold Washout)
-   - 5D QQQ vs QQQE:    +0.82%  (Positive = Cap-Weight Leading | Negative = Broad Rotation)
+   - NDX > 20-Day SMA:  24.8%
+   - NDX > 50-Day SMA:  12.9%
+   - McClellan Osc:     -2.0  (> +60 Overbought Thrust | < -60 Oversold Washout)
+   - 5D QQQ vs QQQE:    +4.08%  (Positive = Cap-Weight Leading | Negative = Broad Rotation)
 
 2. INTRADAY NQ EXECUTION PULSE: BROAD ROTATION UP
    - NQ Read:           Mega-caps lagging while broad NDX advances. Constructive under-the-hood accumulation.
@@ -17,16 +17,16 @@ NDX STOCK-LEVEL DASHBOARD BRIEFING | Session: 2026-12-16 | Run: 2026-12-16 15:15
    - Outlier Filter:    Kurtosis 1.17 | Skew 1.15 (> 5.0 signals single-stock earnings distortion)
 
 3. TOP 5 NDX LEADERS (1D %)
-   - CRWV  (Bottom 91): +14.24% | 5D:  +0.47% | $Vol: $2.87B
-   - SNDK  (Bottom 91): +11.83% | 5D:  -1.51% | $Vol: $8.76B
-   - STX   (Bottom 91): +11.20% | 5D:  +5.51% | $Vol: $2.05B
-   - WDC   (Bottom 91): +11.07% | 5D: +10.37% | $Vol: $3.39B
+   - CRWV  (Bottom 91): +14.24% | 5D: +14.14% | $Vol: $2.87B
+   - SNDK  (Bottom 91): +11.83% | 5D: +12.67% | $Vol: $8.76B
+   - STX   (Bottom 91): +11.20% | 5D:  +5.51% | $Vol: $4.10B
+   - WDC   (Bottom 91): +11.07% | 5D: +24.56% | $Vol: $2.17B
    - ALAB  (Bottom 91): +10.38% | 5D:  +7.92% | $Vol: $0.77B
 
 4. BOTTOM 5 NDX LAGGARDS (1D %)
-   - RKLB  (Bottom 91):  -5.66% | 5D:  -7.35% | $Vol: $2.06B
-   - MSTR  (Bottom 91):  -5.44% | 5D: -23.50% | $Vol: $2.15B
-   - TTWO  (Bottom 91):  -2.91% | 5D: -16.19% | $Vol: $0.68B
+   - RKLB  (Bottom 91):  -5.66% | 5D:  -2.79% | $Vol: $2.06B
+   - MSTR  (Bottom 91):  -5.44% | 5D: -11.78% | $Vol: $2.15B
+   - TTWO  (Bottom 91):  -2.91% | 5D: -11.07% | $Vol: $0.68B
    - SBUX  (Bottom 91):  -2.24% | 5D:  -6.91% | $Vol: $0.58B
-   - SPCX  (Top 10   ):  -1.41% | 5D:  +6.69% | $Vol: $31.79B
+   - SPCX  (Top 10   ):  -1.41% | 5D:  +6.64% | $Vol: $15.27B
 ======================================================================
