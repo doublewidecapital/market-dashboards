@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-17 10:55 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-17 11:00 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,157.38 | VIX 20.9 (-2.87, IV Pctl: 78th) | RV21: 28.4%
+- Spot / VIX / RV21: 7,165.30 | VIX 20.85 (-2.92, IV Pctl: 78th) | RV21: 28.5%
 - Base Case Regime: Negative Gamma + Call Chase: Squeeze / Upside Air Pocket
-- 0DTE vs. Multi-Expiry: Intraday Pacifier (0DTE + / Multi -) (0DTE: $5.38B vs. Multi: $-33.75B)
-- Vanna & Charm: INACTIVE: Normal Positioning | Charm: Balanced Pin (Mid-Range)
-- Net Dealer GEX: $-33.75B (60% Negative Gamma)
+- 0DTE vs. Multi-Expiry: Intraday Pacifier (0DTE + / Multi -) (0DTE: $7.63B vs. Multi: $-28.27B)
+- Vanna & Charm: INACTIVE: Normal Positioning | Charm: Call Unwind Drag (Near Call Wall)
+- Net Dealer GEX: $-28.27B (58% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7170 (5593.7M), 7135 (691.2M)
-- Gamma Flip Level: 7,157.38
-- Primary Support (Put Walls): 7145 (514.2M), 7150 (455.2M)
+- Primary Resistance (Call Walls): 7170 (7760.5M), 7135 (655.9M)
+- Gamma Flip Level: 7,165.30
+- Primary Support (Put Walls): 7150 (294.0M), 7145 (286.1M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
 - Primary 0DTE Structure [2026-12-17 (0DTE)]: Bullish Put Credit Spread (15-pt Width) [PASS]
-  * Strikes: 7145/7130 | Mid Price: $4.05 Credit | Net Delta: +0.16Δ
-  * Max Profit: $405 | Max Risk: $1,095 | Breakeven: 7,140.95
-  * Rationale: Anchored at 7145 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 7145 Put Wall.
-- Base Case Invalidation: Rejection back below 7,228.95 or call flow reversal.
+  * Strikes: 7150/7135 | Mid Price: $3.40 Credit | Net Delta: +0.12Δ
+  * Max Profit: $340 | Max Risk: $1,160 | Breakeven: 7,146.60
+  * Rationale: Anchored at 7150 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 7150 Put Wall.
+- Base Case Invalidation: Rejection back below 7,236.95 or call flow reversal.
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
