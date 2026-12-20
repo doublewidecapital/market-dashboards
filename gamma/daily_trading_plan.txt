@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-17 12:45 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-20 11:16 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,185.25 | VIX 20.47 (-3.30, IV Pctl: 76th) | RV21: 28.8%
-- Base Case Regime: Negative Gamma + Call Chase: Squeeze / Upside Air Pocket
-- 0DTE vs. Multi-Expiry: Intraday Pacifier (0DTE + / Multi -) (0DTE: $3.73B vs. Multi: $-27.58B)
+- Spot / VIX / RV21: 7,301.33 | VIX 17.39 (-2.99, IV Pctl: 48th) | RV21: 29.5%
+- Base Case Regime: Positive Gamma + Overextended: Exhaustion / Mean-Reverting Fade
+- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $4.11B vs. Multi: $27.43B)
 - Vanna & Charm: BREACHED: Put Wall Vacuum Active | Charm: Balanced Pin (Mid-Range)
-- Net Dealer GEX: $-27.58B (58% Negative Gamma)
+- Net Dealer GEX: $27.43B (35% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7170 (4036.4M), 7195 (271.7M)
-- Gamma Flip Level: 7,357.74
-- Primary Support (Put Walls): 7200 (513.6M), 7190 (163.9M)
+- Primary Resistance (Call Walls): 7300 (613.0M), 7200 (399.9M)
+- Gamma Flip Level: 7,212.97
+- Primary Support (Put Walls): 7350 (243.7M), 7300 (160.4M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
-- Primary 0DTE Structure [2026-12-17 (0DTE)]: Bearish Put Debit Spread (15-pt Width) [FILTERED OUT (Below Min Credit / R:R)]
-  * Strikes: 7185/7200 | Mid Price: $10.05 Debit | Net Delta: -0.49Δ
-  * Max Profit: $495 | Max Risk: $1,005 | Breakeven: 7,189.95
-  * Rationale: Dealers sell futures below breached 7200 Put Wall. | Invalidation: Reclaim and 15m hold above 7200.
-- Base Case Invalidation: Rejection back below 7,400.81 or call flow reversal.
+- Primary 0DTE Structure [2026-12-21 (1DTE)]: Bearish Put Debit Spread (10-pt Width) [FILTERED OUT (Below Min Credit / R:R)]
+  * Strikes: 7340/7350 | Mid Price: $7.25 Debit | Net Delta: -0.05Δ
+  * Max Profit: $275 | Max Risk: $725 | Breakeven: 7,342.75
+  * Rationale: Dealers sell futures below breached 7350 Put Wall. | Invalidation: Reclaim and 15m hold above 7350.
+- Base Case Invalidation: Sustained high-volume hold above 7,300 Call Wall.
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
