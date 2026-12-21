@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 13:45 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 13:50 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,334.80 | VIX 17.13 (-0.26, IV Pctl: 44th) | RV21: 28.6%
+- Spot / VIX / RV21: 7,336.28 | VIX 17.1 (-0.29, IV Pctl: 43th) | RV21: 28.6%
 - Base Case Regime: Positive Gamma + Vol Crush: Pin & Grind
-- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $9.11B vs. Multi: $19.3B)
+- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $11.34B vs. Multi: $22.43B)
 - Vanna & Charm: BREACHED: Put Wall Vacuum Active | Charm: Balanced Pin (Mid-Range)
-- Net Dealer GEX: $19.3B (43% Negative Gamma)
+- Net Dealer GEX: $22.43B (42% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7340 (4537.0M), 7335 (4452.6M)
-- Gamma Flip Level: 7,274.90
-- Primary Support (Put Walls): 7350 (876.1M), 7330 (334.7M)
+- Primary Resistance (Call Walls): 7340 (6435.4M), 7335 (4392.9M)
+- Gamma Flip Level: 7,270.43
+- Primary Support (Put Walls): 7345 (254.6M), 7340 (243.5M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
 - Primary 0DTE Structure [2026-12-21 (0DTE)]: Bearish Put Debit Spread (10-pt Width) [FILTERED OUT (Below Min Credit / R:R)]
-  * Strikes: 7340/7350 | Mid Price: $8.35 Debit | Net Delta: +0.04Δ
-  * Max Profit: $165 | Max Risk: $835 | Breakeven: 7,341.65
-  * Rationale: Dealers sell futures below breached 7350 Put Wall. | Invalidation: Reclaim and 15m hold above 7350.
-- Base Case Invalidation: Break and hold below the gamma flip (7,279.79).
+  * Strikes: 7335/7345 | Mid Price: $6.45 Debit | Net Delta: -0.60Δ
+  * Max Profit: $355 | Max Risk: $645 | Breakeven: 7,338.55
+  * Rationale: Dealers sell futures below breached 7345 Put Wall. | Invalidation: Reclaim and 15m hold above 7345.
+- Base Case Invalidation: Break and hold below the gamma flip (7,281.26).
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
