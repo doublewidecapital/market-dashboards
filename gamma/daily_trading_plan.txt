@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 11:25 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 11:30 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,323.75 | VIX 17.73 (+0.34, IV Pctl: 51th) | RV21: 28.6%
-- Base Case Regime: Positive Gamma + Overextended: Exhaustion / Mean-Reverting Fade
-- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $5.06B vs. Multi: $13.88B)
+- Spot / VIX / RV21: 7,318.22 | VIX 17.91 (+0.52, IV Pctl: 53th) | RV21: 28.6%
+- Base Case Regime: Positive Gamma + Vol Crush: Pin & Grind
+- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $4.68B vs. Multi: $12.54B)
 - Vanna & Charm: BREACHED: Put Wall Vacuum Active | Charm: Balanced Pin (Mid-Range)
-- Net Dealer GEX: $13.88B (45% Negative Gamma)
+- Net Dealer GEX: $12.54B (45% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7320 (1166.5M), 7330 (1090.9M)
-- Gamma Flip Level: 7,266.56
-- Primary Support (Put Walls): 7325 (1156.7M), 7330 (237.2M)
+- Primary Resistance (Call Walls): 7320 (1225.7M), 7310 (880.9M)
+- Gamma Flip Level: 7,265.71
+- Primary Support (Put Walls): 7325 (887.2M), 7310 (389.1M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
-- Primary 0DTE Structure [2026-12-21 (0DTE)]: Bearish Put Debit Spread (10-pt Width) [PASS]
-  * Strikes: 7315/7325 | Mid Price: $4.15 Debit | Net Delta: -0.38Δ
-  * Max Profit: $585 | Max Risk: $415 | Breakeven: 7,320.85
+- Primary 0DTE Structure [2026-12-21 (0DTE)]: Bearish Put Debit Spread (10-pt Width) [FILTERED OUT (Below Min Credit / R:R)]
+  * Strikes: 7315/7325 | Mid Price: $5.20 Debit | Net Delta: -0.40Δ
+  * Max Profit: $480 | Max Risk: $520 | Breakeven: 7,319.80
   * Rationale: Dealers sell futures below breached 7325 Put Wall. | Invalidation: Reclaim and 15m hold above 7325.
-- Base Case Invalidation: Sustained high-volume hold above 7,320 Call Wall.
+- Base Case Invalidation: Break and hold below the gamma flip (7,281.63).
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
