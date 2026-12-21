@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 08:45 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 08:50 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,301.33 | VIX 17.33 (-0.06, IV Pctl: 46th) | RV21: 29.5%
+- Spot / VIX / RV21: 7,359.30 | VIX 17.2 (-0.19, IV Pctl: 44th) | RV21: 28.7%
 - Base Case Regime: Positive Gamma + Overextended: Exhaustion / Mean-Reverting Fade
-- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $4.79B vs. Multi: $27.75B)
+- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $7.88B vs. Multi: $22.3B)
 - Vanna & Charm: INACTIVE: Normal Positioning | Charm: Balanced Pin (Mid-Range)
-- Net Dealer GEX: $27.75B (35% Negative Gamma)
+- Net Dealer GEX: $22.3B (42% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7300 (1294.9M), 7305 (516.6M)
-- Gamma Flip Level: 7,229.32
-- Primary Support (Put Walls): 7300 (338.8M), 7325 (247.4M)
+- Primary Resistance (Call Walls): 7350 (1680.6M), 7360 (1326.3M)
+- Gamma Flip Level: 7,263.38
+- Primary Support (Put Walls): 7350 (899.0M), 7345 (313.3M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
 - Primary 0DTE Structure [2026-12-21 (0DTE)]: Bullish Put Credit Spread (10-pt Width) [PASS]
-  * Strikes: 7300/7290 | Mid Price: $3.60 Credit | Net Delta: +0.12Δ
-  * Max Profit: $360 | Max Risk: $640 | Breakeven: 7,296.40
-  * Rationale: Anchored at 7300 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 7300 Put Wall.
-- Base Case Invalidation: Sustained high-volume hold above 7,300 Call Wall.
+  * Strikes: 7350/7340 | Mid Price: $2.15 Credit | Net Delta: +0.12Δ
+  * Max Profit: $215 | Max Risk: $785 | Breakeven: 7,347.85
+  * Rationale: Anchored at 7350 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 7350 Put Wall.
+- Base Case Invalidation: Sustained high-volume hold above 7,350 Call Wall.
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
