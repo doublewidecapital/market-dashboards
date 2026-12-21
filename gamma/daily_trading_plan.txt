@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 11:35 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 11:40 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,317.68 | VIX 17.92 (+0.53, IV Pctl: 53th) | RV21: 28.6%
-- Base Case Regime: Positive Gamma + Vol Crush: Pin & Grind
-- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $4.42B vs. Multi: $12.18B)
+- Spot / VIX / RV21: 7,322.15 | VIX 17.82 (+0.43, IV Pctl: 52th) | RV21: 28.6%
+- Base Case Regime: Positive Gamma + Overextended: Exhaustion / Mean-Reverting Fade
+- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $4.15B vs. Multi: $12.8B)
 - Vanna & Charm: BREACHED: Put Wall Vacuum Active | Charm: Balanced Pin (Mid-Range)
-- Net Dealer GEX: $12.18B (45% Negative Gamma)
+- Net Dealer GEX: $12.8B (45% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7320 (1280.6M), 7310 (948.4M)
-- Gamma Flip Level: 7,265.01
-- Primary Support (Put Walls): 7325 (861.7M), 7310 (409.9M)
+- Primary Resistance (Call Walls): 7320 (1324.5M), 7325 (1030.3M)
+- Gamma Flip Level: 7,264.02
+- Primary Support (Put Walls): 7325 (1192.4M), 7320 (246.6M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
-- Primary 0DTE Structure [2026-12-21 (0DTE)]: Bearish Put Debit Spread (10-pt Width) [FILTERED OUT (Below Min Credit / R:R)]
-  * Strikes: 7315/7325 | Mid Price: $5.40 Debit | Net Delta: -0.41Δ
-  * Max Profit: $460 | Max Risk: $540 | Breakeven: 7,319.60
+- Primary 0DTE Structure [2026-12-21 (0DTE)]: Bearish Put Debit Spread (10-pt Width) [PASS]
+  * Strikes: 7315/7325 | Mid Price: $4.45 Debit | Net Delta: -0.42Δ
+  * Max Profit: $555 | Max Risk: $445 | Breakeven: 7,320.55
   * Rationale: Dealers sell futures below breached 7325 Put Wall. | Invalidation: Reclaim and 15m hold above 7325.
-- Base Case Invalidation: Break and hold below the gamma flip (7,281.09).
+- Base Case Invalidation: Sustained high-volume hold above 7,320 Call Wall.
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
