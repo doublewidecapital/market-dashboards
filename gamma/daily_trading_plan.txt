@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 10:40 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 10:45 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,337.75 | VIX 17.58 (+0.19, IV Pctl: 50th) | RV21: 28.6%
+- Spot / VIX / RV21: 7,339.89 | VIX 17.54 (+0.15, IV Pctl: 50th) | RV21: 28.7%
 - Base Case Regime: Positive Gamma + Vol Crush: Pin & Grind
-- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $8.41B vs. Multi: $18.96B)
+- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $8.53B vs. Multi: $19.99B)
 - Vanna & Charm: BREACHED: Put Wall Vacuum Active | Charm: Balanced Pin (Mid-Range)
-- Net Dealer GEX: $18.96B (43% Negative Gamma)
+- Net Dealer GEX: $19.99B (43% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7340 (3343.0M), 7350 (2069.4M)
-- Gamma Flip Level: 7,268.13
-- Primary Support (Put Walls): 7350 (1098.1M), 7345 (590.2M)
+- Primary Resistance (Call Walls): 7340 (3473.8M), 7350 (2470.0M)
+- Gamma Flip Level: 7,265.21
+- Primary Support (Put Walls): 7350 (1325.5M), 7345 (728.8M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
 - Primary 0DTE Structure [2026-12-21 (0DTE)]: Bearish Put Debit Spread (10-pt Width) [FILTERED OUT (Below Min Credit / R:R)]
-  * Strikes: 7340/7350 | Mid Price: $5.60 Debit | Net Delta: -0.28Δ
-  * Max Profit: $440 | Max Risk: $560 | Breakeven: 7,344.40
+  * Strikes: 7340/7350 | Mid Price: $5.55 Debit | Net Delta: -0.32Δ
+  * Max Profit: $445 | Max Risk: $555 | Breakeven: 7,344.45
   * Rationale: Dealers sell futures below breached 7350 Put Wall. | Invalidation: Reclaim and 15m hold above 7350.
-- Base Case Invalidation: Break and hold below the gamma flip (7,282.72).
+- Base Case Invalidation: Break and hold below the gamma flip (7,266.49).
 
 RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
