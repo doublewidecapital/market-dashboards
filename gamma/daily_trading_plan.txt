@@ -1,23 +1,23 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 10:05 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-21 10:10 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX / RV21: 7,358.90 | VIX 17.13 (-0.26, IV Pctl: 44th) | RV21: 28.7%
+- Spot / VIX / RV21: 7,358.57 | VIX 17.11 (-0.28, IV Pctl: 44th) | RV21: 28.7%
 - Base Case Regime: Positive Gamma + Overextended: Exhaustion / Mean-Reverting Fade
-- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $8.34B vs. Multi: $22.55B)
+- 0DTE vs. Multi-Expiry: Ironclad Compression (0DTE + / Multi +) (0DTE: $8.5B vs. Multi: $22.99B)
 - Vanna & Charm: INACTIVE: Normal Positioning | Charm: Balanced Pin (Mid-Range)
-- Net Dealer GEX: $22.55B (42% Negative Gamma)
+- Net Dealer GEX: $22.99B (42% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7350 (2388.1M), 7360 (2056.7M)
-- Gamma Flip Level: 7,266.70
-- Primary Support (Put Walls): 7350 (1296.6M), 7345 (380.9M)
+- Primary Resistance (Call Walls): 7350 (2448.8M), 7360 (2111.7M)
+- Gamma Flip Level: 7,266.04
+- Primary Support (Put Walls): 7350 (1386.0M), 7345 (388.9M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
 - Primary 0DTE Structure [2026-12-21 (0DTE)]: Bullish Put Credit Spread (10-pt Width) [PASS]
-  * Strikes: 7350/7340 | Mid Price: $2.95 Credit | Net Delta: +0.17Δ
-  * Max Profit: $295 | Max Risk: $705 | Breakeven: 7,347.05
+  * Strikes: 7350/7340 | Mid Price: $2.50 Credit | Net Delta: +0.16Δ
+  * Max Profit: $250 | Max Risk: $750 | Breakeven: 7,347.50
   * Rationale: Anchored at 7350 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 7350 Put Wall.
 - Base Case Invalidation: Sustained high-volume hold above 7,350 Call Wall.
 
